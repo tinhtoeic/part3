@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diệu Thanh English</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Diệu Thanh English</h1>
+        <div class="subtitle">Luyện Nghe TOEIC Part 3</div>
+      </header>
+
+      <div id="name-input" class="name-input">
+        <div class="input-box">
+          <h2>Nhập Tên Của Bạn</h2>
+          <input
+            type="text"
+            id="user-name"
+            placeholder="Nhập tên của bạn..."
+            required
+          />
+          <button id="start-test" class="control-button">Bắt Đầu</button>
+        </div>
+      </div>
+
+      <div id="segment-selection" class="segment-selection hidden">
+        <button id="back-to-tests" class="back-button">Quay Lại</button>
+        <h2>Chọn Đoạn Để Luyện Tập</h2>
+        <div id="segment-grid" class="segment-grid"></div>
+        <button id="start-practice" class="control-button" disabled>
+          Bắt Đầu Luyện Tập
+        </button>
+      </div>
+
+      <div id="test-container" class="test-container hidden">
+        <div class="test-header">
+          <button id="back-to-segments" class="back-button">Quay Lại</button>
+          <div class="test-info">
+            <span id="user-info"></span>
+            <span id="current-segment-info"></span>
+            <span id="progress-info"></span>
+          </div>
+          <div class="navigation-buttons">
+            <button id="previous-segment" class="control-button">
+              Quay Lại Đoạn Trước
+            </button>
+            <button id="next-segment" class="control-button">
+              Đoạn Tiếp Theo
+            </button>
+          </div>
+        </div>
+        <div class="test-content">
+          <div class="image-container" id="image-container"></div>
+          <div class="audio-player-container">
+            <div class="audio-player">
+              <audio id="audio-player" controls></audio>
+              <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+              </div>
+            </div>
+            <div
+              id="questions-container"
+              class="questions-container scrollable-container"
+            ></div>
+          </div>
+        </div>
+        <div class="test-controls">
+          <button id="submit-answers" class="control-button" disabled>
+            Nộp Bài Tất Cả
+            <span class="submit-disabled-tooltip"
+              >Hoàn thành tất cả đoạn để nộp bài</span
+            >
+          </button>
+          <button id="play-again" class="control-button">Nghe Lại</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="made-by">Made by Nguyễn Tình</div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,492 @@
+{
+  "title": "Bài Test 9",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test_09-32-34.mp3",
+      "transcript": "W-Am: Mr. Hughes? My name is Ms. Ayhan. I'll be interviewing you today for the open position of patient transporter. I see on your application that you've worked in health care before.\nM-Cn: That's right. I worked at the main reception desk at the Southeast Regional Hospital for a while. But I'd like to try a different role.\nW-Am: You'd be responsible for moving patients to various locations throughout the hospital. It'll involve about six miles of walking every shift. Are you OK with that?\nM-Cn: I actually do a lot of hiking and rock climbing in my free time. So I'm looking forward to having a job that'll have me on my feet more.",
+      "questions": [
+        {
+          "text": "Where is the conversation taking place?",
+          "options": [
+            { "text": "At an athletic club" },
+            { "text": "At a hospital" },
+            { "text": "At a shipping company" },
+            { "text": "At an accounting firm" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What was the man's previous job?",
+          "options": [
+            { "text": "Receptionist" },
+            { "text": "Custodian" },
+            { "text": "Tour guide" },
+            { "text": "Bus driver" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman emphasize about the job being offered?",
+          "options": [
+            { "text": "It demands long hours." },
+            { "text": "It requires a lot of experience." },
+            { "text": "It offers a competitive salary." },
+            { "text": "It involves a lot of walking." }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test_09-35-37.mp3",
+      "transcript": "W-Br: Hello. I'm calling to discuss the men's suit and coat store that you want to open.\nM-Cn: Thanks for returning our call. My cousin and I are both on the line.\nM-Au: Yes-thanks. At first, we were just going to open the business without any advertising.\nM-Cn: Right. But then we consulted a friend in the retail industry. He said a strong advertising campaign makes a difference and referred us to you.\nW-Br: He's right. You need to advertise your store before it opens.\nM-Au: Have you looked at the information we sent?\nW-Br: Yes, and here's what I think: first, you should emphasize the fact that this will be a family-run business. Local customers will appreciate that.",
+      "questions": [
+        {
+          "text": "What kind of business will the men open?",
+          "options": [
+            { "text": "An electronics repair shop" },
+            { "text": "A car dealership" },
+            { "text": "A restaurant" },
+            { "text": "A clothing store" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "How did the men learn about the woman's consulting service?",
+          "options": [
+            { "text": "From a local business owner" },
+            { "text": "From a marketing course" },
+            { "text": "From a friend who works in retail" },
+            { "text": "From a newspaper advertisement" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman say should be emphasized about a business?",
+          "options": [
+            { "text": "That it will provide many jobs" },
+            { "text": "That it will be run by family members" },
+            { "text": "That its owners have a lot of experience" },
+            { "text": "That its owners live in the neighborhood" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test_09-38-40.mp3",
+      "transcript": "M-Au: Look what just arrived-they're the new handheld scanners we've been waiting for!\nW-Br: That's exciting! It's going to be so much easier to scan the groceries with these. Do you know when they'll be installed at each of the checkout stations?\nM-Au: Our manager is hoping to set them up tomorrow night after the store closes. She asked if I could help, but I'm not available.\nW-Br: Oh, I can stay late tomorrow night. I'll go let her know.",
+      "questions": [
+        {
+          "text": "What are the speakers excited about?",
+          "options": [
+            { "text": "An upcoming holiday" },
+            { "text": "A staff training session" },
+            { "text": "Some new equipment" },
+            { "text": "Some staff discounts" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Where most likely do the speakers work?",
+          "options": [
+            { "text": "At a train station" },
+            { "text": "At a grocery store" },
+            { "text": "At an electronics store" },
+            { "text": "At a medical center" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the woman tell her manager?",
+          "options": [
+            { "text": "She can work extra hours." },
+            { "text": "She needs more supplies." },
+            { "text": "She stocked some shelves." },
+            { "text": "She completed a project." }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test_09-41-43.mp3",
+      "transcript": "W-Am: I'm Mona Pahlavi, from Pahlavi Construction, and this is Ms. Taylor, our interior designer. We're looking for a source for reclaimed lumber. Many customers are asking to incorporate old wood into their construction projects.\nM-Au: You've come to the right place. We carry wood rescued from barns, factories, and other structures that have been torn down.\nW-Br: People think using reclaimed lumber is cost-effective. Is that true?\nM-Au: Surprisingly, no. It's actually more expensive because we have to go through a lengthy process to make the wood reusable.\nW-Am: Hmm. What do you think about that, Ms. Taylor?\nW-Br: Customers will pay more for the old wood look, but I'm sure they'd like to see some samples before deciding.",
+      "questions": [
+        {
+          "text": "What type of business do the women work at?",
+          "options": [
+            { "text": "A furniture store" },
+            { "text": "A hardware store" },
+            { "text": "A construction company" },
+            { "text": "A landscaping service" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "According to the man, what may be surprising about a product?",
+          "options": [
+            { "text": "Its weight" },
+            { "text": "Its durability" },
+            { "text": "Its cost" },
+            { "text": "Its color" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will Ms. Taylor most likely ask the man for?",
+          "options": [
+            { "text": "Some samples" },
+            { "text": "A software demonstration" },
+            { "text": "Some equipment" },
+            { "text": "Free delivery" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test_09-44-46.mp3",
+      "transcript": "M-Au: Thanks for agreeing to give me a tour of your company, Ms. Varma. It'll provide plenty of information to use in my article for the newspaper.\nW-Am: No problem. Did you say you write a series about local businesses?\nM-Au: Yes. I do a weekly column spotlighting the histories of unique companies in our region. Now, I read that your father founded the company.\nW-Am: That's right. He started it with only ten employees.\nM-Au: It seems like it's expanded a lot since then, right?\nW-Am: We export to fifty-nine countries around the world.\nM-Au: Impressive!\nW-Am: Let me show you the shipping area.",
+      "questions": [
+        {
+          "text": "Who most likely is the man?",
+          "options": [
+            { "text": "A history professor" },
+            { "text": "A mechanic" },
+            { "text": "A lawyer" },
+            { "text": "A journalist" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man say he read about the company?",
+          "options": [
+            { "text": "It was started by the woman's father." },
+            { "text": "It manufactures automobile parts." },
+            { "text": "It was recently purchased by a competitor." },
+            { "text": "It is the area's largest employer." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Why does the woman say, \"We export to fifty-nine countries around the world\"?",
+          "options": [
+            { "text": "To correct an error" },
+            { "text": "To justify a decision" },
+            { "text": "To confirm an assumption" },
+            { "text": "To explain a delay" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test_09-47-49.mp3",
+      "transcript": "W-Br: Hi, Sergey. Have you been able to finish the updates for the new bridge we're designing? I'd like to include them in the agenda for our client meeting next week.\nM-Au: Yes. I've reinforced some structural features and added the pedestrian walkway they asked for.\nW-Br: Oh, perfect! Could you take over that part of the meeting to explain the changes to the clients?\nM-Au: Sure, I can do that. But first, I'll send you the updated calculations on the bridge's weight capacity. Some of the numbers have changed significantly because of the structural changes we've made.\nW-Br: OK. I'll take a look tomorrow and get back to you.",
+      "questions": [
+        {
+          "text": "Who most likely are the speakers?",
+          "options": [
+            { "text": "Artists" },
+            { "text": "Engineers" },
+            { "text": "Accountants" },
+            { "text": "Lawyers" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman ask the man to do?",
+          "options": [
+            { "text": "Lead part of a meeting" },
+            { "text": "Revise a cost estimate" },
+            { "text": "Contact a client" },
+            { "text": "Perform an inspection" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the man send the woman?",
+          "options": [
+            { "text": "An itinerary" },
+            { "text": "A contract" },
+            { "text": "Some driving directions" },
+            { "text": "Some calculations" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test_09-50-52.mp3",
+      "transcript": "W-Br: Ketan, what do you think about this month's marketing report? It looks like our computer keyboard sales are decreasing.\nM-Cn: Yes, I saw that. I think it may be connected to our existing marketing strategies. The keyboards are advertised mostly on our Web site. I think we need to look into expanding our advertising campaign to other types of media.\nW-Br: That's a good idea. Perhaps we need to advocate for a larger marketing budget. That would provide us with more options. Let's bring this up at our next marketing meeting.",
+      "questions": [
+        {
+          "text": "What products are the speakers discussing?",
+          "options": [
+            { "text": "Software programs" },
+            { "text": "Screen protectors" },
+            { "text": "Computer keyboards" },
+            { "text": "Wireless printers" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "According to the man, how are the products currently being advertised?",
+          "options": [
+            { "text": "On television" },
+            { "text": "On a Web site" },
+            { "text": "In magazines" },
+            { "text": "By direct mail" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What topic will the speakers discuss at a meeting?",
+          "options": [
+            { "text": "Budget changes" },
+            { "text": "Design modifications" },
+            { "text": "Production delays" },
+            { "text": "Open job positions" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test_09-53-55.mp3",
+      "transcript": "W-Am: Hi, Raul. I wanted to let you know that we received all of the bids we were waiting on for the Meyerville Bridge replacement project.\nM-Cn: Thanks. Are there any acceptable bids? I'm worried that with costs rising nowadays we may exceed our budget for city infrastructure projects.\nW-Am: Well, steel costs per ton are in the thousands for every bid.\nM-Cn: I see. We've already reached out to all of the contractors we can, so we'll just need to seek additional funding, then. Let's put together a spreadsheet comparing the bids this afternoon. We'll use that for reference at our next transportation department meeting.",
+      "questions": [
+        {
+          "text": "What project are the speakers mainly discussing?",
+          "options": [
+            { "text": "The demolition of a shopping center" },
+            { "text": "The construction of a skyscraper" },
+            { "text": "The replacement of a bridge" },
+            { "text": "The redesign of a train station" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman imply when she says, \"steel costs per ton are in the thousands for every bid\"?",
+          "options": [
+            { "text": "A coworker's calculations are incorrect." },
+            { "text": "The man's concern is justified." },
+            { "text": "A contractor should be replaced." },
+            { "text": "A new construction method will be used." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the speakers do this afternoon?",
+          "options": [
+            { "text": "Take some photographs" },
+            { "text": "Organize a site visit" },
+            { "text": "Create a spreadsheet" },
+            { "text": "Speak to an accountant" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test_09-56-58.mp3",
+      "transcript": "M-Au: Hi, Amy. I just got back from that industry trade show in Vancouver. Thanks for recommending the Arch Coast Hotel.\nW-Am: I thought you'd like it. I know how important conservation is to you. Did you know that it was the first environmentally sustainable hotel in Canada?\nM-Au: Yes, I spoke with the owner. He described the hotel's history and told me about their plans. They'll be closed next month while they work on an addition to the main building.",
+      "questions": [
+        {
+          "text": "Why was the man in Vancouver?",
+          "options": [
+            { "text": "To attend a trade show" },
+            { "text": "To meet with a client" },
+            { "text": "To take a vacation" },
+            { "text": "To facilitate a workshop" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman say about a hotel?",
+          "options": [
+            { "text": "It was a suitable venue for an event." },
+            { "text": "It was reserved by a professional organization." },
+            { "text": "It is environmentally friendly." },
+            { "text": "It is convenient to public transportation." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why will the hotel close temporarily?",
+          "options": [
+            { "text": "To allow staff to conduct a training session" },
+            { "text": "To be subject to an inspection" },
+            { "text": "To accommodate an expansion" },
+            { "text": "To ensure movers have access to the rooms" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test_09-59-61.mp3",
+      "transcript": "M-Cn: Francesca, welcome! I hope you didn't have too much trouble finding our banking office. Please, take a seat. I've read your application, and it looks like we'll be able to finance your business project.\nW-Br: Oh, that's wonderful news! Opening a flower shop has been my dream for so long.\nM-Cn: Absolutely. I just have one detail to confirm. Do you still live at 21 Anderson Avenue?\nW-Br: Actually, I've recently moved. Here's a card with my new address.\nM-Cn: Thanks! I'll be right back. I need to go over to the printer to pick up some documents that I need you to sign.",
+      "questions": [
+        {
+          "text": "What did the woman apply for?",
+          "options": [
+            { "text": "A professional license" },
+            { "text": "A job at a bank" },
+            { "text": "A business loan" },
+            { "text": "A credit card" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What information does the man ask the woman to verify?",
+          "options": [
+            { "text": "Her income" },
+            { "text": "Her account number" },
+            { "text": "Her phone number" },
+            { "text": "Her address" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the woman most likely do next?",
+          "options": [
+            { "text": "Sign some documents" },
+            { "text": "Download some software" },
+            { "text": "Speak with a friend" },
+            { "text": "Make an appointment" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test_09-62-64.mp3",
+      "image": "images/T9_6264.png",
+      "transcript": "W-Am: Goodland Nature Preserve and Resort. How may I help you?\nM-Cn: I have a two-person cabin booked for next Monday night, but I'm hoping to change my reservation.\nW-Am: OK-to a different day?\nM-Cn: No, we still want to stay on Monday night, but we'd like a bigger cabin.\nW-Am: What size do you need?\nM-Cn: One that accommodates three or more people.\nW-Am: Well, there's only one larger cabin available. It costs 150 dollars.\nM-Cn: That's fine-we'll take it! Also, do you offer private tours of the nature preserve?\nW-Am: We do! It's complimentary with your cabin booking. Just let me know when you'd like to do it, and I'll make arrangements with our guide.",
+
+      "questions": [
+        {
+          "text": "When will the man stay at the resort?",
+          "options": [
+            { "text": "On Monday night" },
+            { "text": "On Tuesday night" },
+            { "text": "On Wednesday night" },
+            { "text": "On Thursday night" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. Which cabin does the man agree to reserve?",
+          "options": [
+            { "text": "North cabin" },
+            { "text": "East cabin" },
+            { "text": "South cabin" },
+            { "text": "West cabin" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What can cabin guests receive free of charge?",
+          "options": [
+            { "text": "Shuttle rides" },
+            { "text": "Swimming pool access" },
+            { "text": "A hot breakfast" },
+            { "text": "A guided tour" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test_09-65-67.mp3",
+      "image": "images/T9_6567.png",
+      "transcript": "W-Br: Can I help you find something, Lee?\nM-Cn: Please! One of the tractors just broke down out in the cornfield, and Kyle sent me back for a toolbox. I just started working here, though, so I'm still getting used to the layout of this place.\nW-Br: Oh, you'll want to go to the toolshed. It's right across the road, next to the pond.\nM-Cn: Alright. Which way is that?\nW-Br: Actually, I'll head over there with you. I need to grab a wheelbarrow.",
+
+      "questions": [
+        {
+          "text": "What problem does the man mention?",
+          "options": [
+            { "text": "A worker has not yet arrived." },
+            { "text": "Some tools have been misplaced." },
+            { "text": "A tractor is not working." },
+            { "text": "Some crops are damaged." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Where does the woman tell the man to go?",
+          "options": [
+            { "text": "To building 1" },
+            { "text": "To building 2" },
+            { "text": "To building 3" },
+            { "text": "To building 4" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman offer to do?",
+          "options": [
+            { "text": "Complete the man's work shift" },
+            { "text": "Go with the man" },
+            { "text": "Move some boxes" },
+            { "text": "Unlock a gate" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test_09-68-70.mp3",
+      "image": "images/T9_6870.png",
+      "transcript": "M-Au: A client just called. I need to check on a large batch of tablecloths, napkins, and linens that we're cleaning.\nW-Am: What's the job number?\nM-Au: Um. Seventeen. They requested that everything be ready tonight instead of tomorrow. Let's make this a priority.\nW-Am: OK. I see their initial order came in at eleven thirty this morning. Their items haven't been placed in the washer yet. When do they need this rush work done?\nM-Au: By five P.M.\nW-Am: We can do it if we put them ahead of job sixteen.\nM-Au: Sounds good.\nW-Am: So I'll just hold sixteen back then. That will help free up some washing machines and dryers.",
+
+      "questions": [
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a fabric store" },
+            { "text": "At an employee staffing service" },
+            { "text": "At a health-inspection department" },
+            { "text": "At a commercial laundry facility" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. Which business did the man receive a request from?",
+          "options": [
+            { "text": "Larkston Hotel" },
+            { "text": "Trissler Hotel" },
+            { "text": "Benchlal Restaurant" },
+            { "text": "Cho Fine Dining" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "How does the woman suggest resolving an issue?",
+          "options": [
+            { "text": "By issuing a refund" },
+            { "text": "By consulting with a supervisor" },
+            { "text": "By explaining a policy to a customer" },
+            { "text": "By adjusting the order of some work" }
+          ],
+          "correct": "D"
+        }
+      ]
+    }
+  ]
+}

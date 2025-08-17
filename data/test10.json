@@ -1,0 +1,492 @@
+{
+  "title": "Bài Test 4",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test_10-32-34.mp3",
+      "transcript": "Man: Welcome to the Firelamp Bistro. How many for dinner?\nWoman: There'll be five of us, but I'm afraid I forgot to make a reservation.\nMan: No problem. But I should mention that we'll be closing earlier than usual this evening for a private event. If you'd like to sit outdoors on the patio while you wait, I'll send a server to get you started with drinks and appetizers. We'll get you seated as soon as possible.\nWoman: That sounds fine. Thank you. And if possible, we'd like to sit in a quieter part of the restaurant. We have some business to discuss.",
+      "questions": [
+        {
+          "text": "What did the woman forget to do?",
+          "options": [
+            { "text": "Ask about menu choices" },
+            { "text": "Reserve a table" },
+            { "text": "Invite a colleague" },
+            { "text": "Bring a parking permit" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say about the restaurant?",
+          "options": [
+            { "text": "There are more customers than usual." },
+            { "text": "There is an upstairs area for parties." },
+            { "text": "The business hours are different today." },
+            { "text": "The waitstaff is new." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman request?",
+          "options": [
+            { "text": "A group discount" },
+            { "text": "A special menu item" },
+            { "text": "To be seated in a quiet area" },
+            { "text": "To be seated near a window" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test_10-35-37.mp3",
+      "transcript": "Woman: Hi, Suresh. Office World Incorporated is thrilled about this collaboration with your company. Your signature line of office products looks great, and we believe they'll sell quite well. We're looking forward to partnering with you.\nMan: Thanks. I look forward to a good working partnership as well. And I'm proud of the fact that all my products are made with recycled materials. I want to promote environmental responsibility.\nWoman: I'm impressed! Ah, and here is Vedika with her camera equipment.\nWoman 2: Hello—I'm here to take some promotional photos. I'd like to get some shots of you with your products, Suresh. We want to post them online.",
+      "questions": [
+        {
+          "text": "What is the conversation mainly about?",
+          "options": [
+            { "text": "A company training initiative" },
+            { "text": "A factory relocation plan" },
+            { "text": "A business collaboration" },
+            { "text": "An upcoming press conference" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man emphasize about some products?",
+          "options": [
+            { "text": "They have a low price point." },
+            { "text": "They can easily be customized." },
+            { "text": "They are designed to be durable." },
+            { "text": "They are made of recycled materials." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why has Vedika joined the meeting?",
+          "options": [
+            { "text": "To discuss sales results" },
+            { "text": "To take some photographs" },
+            { "text": "To conduct an interview" },
+            { "text": "To go over customer feedback" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test_10-38-40.mp3",
+      "transcript": "Man: Hi, Lirong. Thanks for meeting with me. I'd like to consider advertising strategies for our bicycle shop during the annual charity bicycle race.\nWoman: Well, like last year, as one of the sponsors of the event, we'll have our company name printed on the banner.\nMan: Great, but this year, I'd also like us to donate our top-of-the-line bicycle to the winner of the race to show how much we care about our community.\nWoman: That's a nice idea, but sponsoring the race is already going to be costly. I'm worried about the added expense of donating a bicycle as well.",
+      "questions": [
+        {
+          "text": "What event are the speakers discussing?",
+          "options": [
+            { "text": "An annual sales promotion" },
+            { "text": "A company picnic" },
+            { "text": "An office health fair" },
+            { "text": "A charity bike race" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man suggest doing this year?",
+          "options": [
+            { "text": "Hiring a caterer" },
+            { "text": "Donating a prize" },
+            { "text": "Changing a location" },
+            { "text": "Updating a logo" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What concern does the woman express?",
+          "options": [
+            { "text": "A proposal may be too costly." },
+            { "text": "An employee needs further training." },
+            { "text": "A guest speaker is not available." },
+            { "text": "A shipment has been delayed." }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test_10-41-43.mp3",
+      "transcript": "Man: Welcome, Farida, and here's your identification badge. My name's Malik Aljohani. I'm a senior engineer, and during your first 60 days at Tilmer Tech, I'll be mentoring you throughout the new-employee onboarding process.\nWoman: I'm glad to be here—your company's one of the top manufacturers of robotic vacuum cleaners in the country. Since I just graduated from university, it's exciting to be applying all that theory directly to this engineering job.\nMan: Absolutely! And right now we're headed to your first activity for today. Like all new engineers here, you'll be tasked with taking apart and reassembling our top-selling product. It's a first step in helping you become knowledgeable about how our product functions.",
+      "questions": [
+        {
+          "text": "Who is the man?",
+          "options": [
+            { "text": "A security guard" },
+            { "text": "A photographer" },
+            { "text": "An engineer" },
+            { "text": "A safety inspector" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What product does the company manufacture?",
+          "options": [
+            { "text": "Drones" },
+            { "text": "Sound systems" },
+            { "text": "Car engines" },
+            { "text": "Vacuum cleaners" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the woman most likely do next?",
+          "options": [
+            { "text": "Report a lost badge" },
+            { "text": "Tour a facility" },
+            { "text": "Work on an assigned task" },
+            { "text": "Fill out some paperwork" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test_10-44-46.mp3",
+      "transcript": "Man: Hey, Jyoti. I can't believe it. You know how I told you that I won some tickets to my favorite basketball team's championship for this weekend? Well, now I can't go.\nWoman: Why? What happened? You look really disappointed.\nMan: One of my clients has requested a rush on their order. I'll need to do a quality check on all the products so we can ship by Monday morning.\nWoman: Well, I'm free this weekend. Why don't I take over for you? Just let your supervisor know that I can do the quality check. You can help me out next weekend.",
+      "questions": [
+        {
+          "text": "What was the man hoping to do this weekend?",
+          "options": [
+            { "text": "Go on a camping trip" },
+            { "text": "Perform in a local band" },
+            { "text": "Attend a sports competition" },
+            { "text": "Volunteer at a community center" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why does the man need to cancel his plans?",
+          "options": [
+            { "text": "A client has made a request." },
+            { "text": "An event has been postponed." },
+            { "text": "A coworker is unavailable." },
+            { "text": "A flight was canceled." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman offer to do?",
+          "options": [
+            { "text": "Change a reservation" },
+            { "text": "Check some products" },
+            { "text": "Speak to the man's supervisor" },
+            { "text": "Give the man a ride" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test_10-47-49.mp3",
+      "transcript": "Woman: I understand that you've found a good candidate to deliver the keynote speech at our conference.\nMan: I have. Dr. Murad Jebreen. He's a specialist in sports medicine, and he's developed new surgical techniques for athletes with knee injuries. His new book on the topic will be published later this month, actually.\nWoman: Oh, yes. I've heard of him. I wonder if we have enough money to give copies to everyone who comes to the conference.\nMan: I can check our budget.",
+      "questions": [
+        {
+          "text": "What was the man asked to do in preparation for a conference?",
+          "options": [
+            { "text": "Choose a caterer" },
+            { "text": "Book the conference rooms" },
+            { "text": "Find a keynote speaker" },
+            { "text": "Make travel arrangements" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Who is the conference intended for?",
+          "options": [
+            { "text": "Baseball coaches" },
+            { "text": "Medical doctors" },
+            { "text": "Accountants" },
+            { "text": "Publishers" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman want to hand out to conference attendees?",
+          "options": [
+            { "text": "Books" },
+            { "text": "Tote bags" },
+            { "text": "Tickets to a sports event" },
+            { "text": "Copies of a speech" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test_10-50-52.mp3",
+      "transcript": "Woman: Hi. I'm calling about your advertisement. I currently rent a space downtown where I build and repair furniture, but the owners just sold the building, and I have to be out by the end of the month.\nMan: Well, my space is quite large—enough to fit two cars or a work truck. It also has a dock in the back to load large containers, if that would be useful to you.\nWoman: Ideally, yes. I build large items, and a loading dock would make pickup and delivery easier.\nMan: Would you like to see it this afternoon? Currently, there's no electricity, but I could call and have it turned on today.",
+      "questions": [
+        {
+          "text": "Who is the woman?",
+          "options": [
+            { "text": "A truck driver" },
+            { "text": "A plumber" },
+            { "text": "A furniture maker" },
+            { "text": "A mechanic" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man highlight about a work space?",
+          "options": [
+            { "text": "It has a loading dock." },
+            { "text": "It is close to the city center." },
+            { "text": "It has an assigned parking space." },
+            { "text": "It has fast Internet service." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man offer to do for the woman?",
+          "options": [
+            { "text": "Print out a contract" },
+            { "text": "Activate a utility" },
+            { "text": "Replace some lights" },
+            { "text": "Apply a discount" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test_10-53-55.mp3",
+      "transcript": "Woman: Waseem, I know this is last-minute, but is there any chance we can add another section to the workbook for tomorrow's seminar?\nMan: Oh. The workbook's already been printed.\nWoman: I see. I just learned that the company added a new policy about working with clients that we need to include.\nMan: Well, why don't we just add an insert to each copy of the workbook before we pass them out? Then everyone will be informed of the change.",
+      "questions": [
+        {
+          "text": "What are the speakers preparing for?",
+          "options": [
+            { "text": "A seminar" },
+            { "text": "A trade show" },
+            { "text": "A client meeting" },
+            { "text": "A book launch" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man imply when he says, \"The workbook's already been printed\"?",
+          "options": [
+            { "text": "He is not sure enough copies were ordered." },
+            { "text": "He is expecting a delivery." },
+            { "text": "A change cannot be made." },
+            { "text": "A task was completed on schedule." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man suggest?",
+          "options": [
+            { "text": "Contacting a presenter" },
+            { "text": "Using a catering service" },
+            { "text": "Adding a page to a book" },
+            { "text": "Revising an invitation" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test_10-56-58.mp3",
+      "transcript": "Man: Hi, Astrid. Thank you for meeting with me.\nWoman: Of course. I have an open-door policy for all my employees here at the factory.\nMan: So, I'd like to talk about changing my work schedule to the day shift.\nWoman: Well, we've had a lot of requests for that lately.\nMan: I see. But remember, I've been working the night shift for over ten years.\nWoman: That's true. Let me look into it. I'll check the schedule and see what I can do. No promises though.",
+      "questions": [
+        {
+          "text": "Who most likely is the woman?",
+          "options": [
+            { "text": "A career counselor" },
+            { "text": "A sales representative" },
+            { "text": "A factory supervisor" },
+            { "text": "A computer programmer" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why does the woman say, \"we've had a lot of requests for that lately\"?",
+          "options": [
+            { "text": "To express doubt about a possibility" },
+            { "text": "To request assistance with a task" },
+            { "text": "To explain a delay" },
+            { "text": "To compliment a colleague" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman say she will do?",
+          "options": [
+            { "text": "Attend a meeting" },
+            { "text": "Check a schedule" },
+            { "text": "Take inventory" },
+            { "text": "Hire more employees" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test_10-59-61.mp3",
+      "transcript": "Woman: I have bad news. Ife just sent me a text message. Her car won't start. The battery seems to be dead. She won't be here in time to lead her tour group.\nMan: Oh no. Well, I'm leading a tour of the seaport this morning.\nWoman: Rajeev, you're available. I know you're technically still in training, but I think you can handle it.\nMan 2: Hmm. The historic warehouse district, right? I'm a little nervous about that.\nMan: You did a great job when you shadowed me on that tour last week. You even answered questions from the group.",
+      "questions": [
+        {
+          "text": "What news does the woman share?",
+          "options": [
+            { "text": "A colleague will be late to work." },
+            { "text": "An item cannot be found." },
+            { "text": "A form has a mistake in it." },
+            { "text": "An order has been canceled." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Who are the men?",
+          "options": [
+            { "text": "Auto mechanics" },
+            { "text": "Factory workers" },
+            { "text": "Boat captains" },
+            { "text": "Tour guides" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why is Rajeev nervous?",
+          "options": [
+            { "text": "He made a mistake on his paperwork." },
+            { "text": "He recently asked for a salary increase." },
+            { "text": "He cannot reach someone by mobile phone." },
+            { "text": "He has not completed his training yet." }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test_10-62-64.mp3",
+      "image": "images/T10_6264.png",
+      "transcript": "Man: We need to check with the project manager about today's construction schedule.\nWoman: I already did—I just came from his office. He said we're going to close off multiple lanes to create a safe work zone.\nMan: Got it. Which ones are we closing?\nWoman: All of them except for the passing lane.\nMan: Wow, this closure is really going to affect the morning commute.\nWoman: You're right. I'm going to ask for extra personnel to help manage the traffic volume.",
+
+      "questions": [
+        {
+          "text": "Where has the woman just come from?",
+          "options": [
+            { "text": "A manager's office" },
+            { "text": "A police station" },
+            { "text": "A rental facility" },
+            { "text": "An equipment storage area" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. Which lane will stay open today?",
+          "options": [
+            { "text": "Lane 1" },
+            { "text": "Lane 2" },
+            { "text": "Lane 3" },
+            { "text": "Lane 4" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman say she will ask for?",
+          "options": [
+            { "text": "A pay raise" },
+            { "text": "Extra supplies" },
+            { "text": "More personnel" },
+            { "text": "A safety barricade" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test_10-65-67.mp3",
+      "image": "images/T10_6567.png",
+      "transcript": "Man: Let's start planning the annual employee retreat.\nWoman: Yes. I think we should hold it outside. We're at our desks all day, so it would be really great to spend some time in the sun.\nMan: I agree. There's a place, Oliver's Orchard, that lets you pick your own fruit. We could have the event there.\nWoman: Great idea. The retreat's in June. Is it open then?\nMan: According to the Web site, they are.\nWoman: Perfect. I'll call the orchard to make a reservation for our group.",
+
+      "questions": [
+        {
+          "text": "What does the woman suggest about an event location?",
+          "options": [
+            { "text": "It should be outdoors." },
+            { "text": "It should be inexpensive." },
+            { "text": "It should be local." },
+            { "text": "It should offer lunch." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. Which fruit will be picked during the event?",
+          "options": [
+            { "text": "Strawberries" },
+            { "text": "Black cherries" },
+            { "text": "Blueberries" },
+            { "text": "Green apples" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman say she will do?",
+          "options": [
+            { "text": "Contact a business" },
+            { "text": "Draft an invitation" },
+            { "text": "Recruit some volunteers" },
+            { "text": "Prepare a budget" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test_10-68-70.mp3",
+      "image": "images/T10_6870.png",
+      "transcript": "Man: Hi. I'm looking for an apartment, and I saw your advertisement. Do you have any two-bedroom apartments available in May?\nWoman: Yes. In fact, we've just finished construction on a new complex.\nMan: Does the complex have a lot of outdoor space? I'd like to have an area to entertain guests outside.\nWoman: Yes, there's plenty of green space. The building in the back corner, farthest from the office, has the most space and a lot of shade.\nMan: I'd be interested in that.\nWoman: And for an extra 80 dollars per month, you can get a reserved parking space right in front of your unit.",
+
+      "questions": [
+        {
+          "text": "Who most likely is the woman?",
+          "options": [
+            { "text": "A landscape worker" },
+            { "text": "A taxi driver" },
+            { "text": "An apartment manager" },
+            { "text": "An interior decorator" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Which location is the woman referring to?",
+          "options": [
+            { "text": "101" },
+            { "text": "102" },
+            { "text": "103" },
+            { "text": "104" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What might the man pay extra for?",
+          "options": [
+            { "text": "A pool membership" },
+            { "text": "A reserved parking space" },
+            { "text": "Monthly maintenance" },
+            { "text": "Laundry facilities" }
+          ],
+          "correct": "B"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "title": "Bài Test 1",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/test1-segment32-34.mp3",
+      "transcript": "Woman: Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\nMan: Well, we deserved it after working so hard this year.\nWoman: I agree. The food was great, especially the peach pie you made. Would you mind sharing the recipe?\nMan: I found the recipe online. I'll send you a link to the Web page. There's a really helpful video that walks you through all the steps. I recommend you watch it first.\nWoman: All right, thanks.",
+      "questions": [
+        {
+          "text": "What event does the woman mention?",
+          "options": [
+            { "text": "A job fair" },
+            { "text": "A cooking class" },
+            { "text": "A fund-raiser" },
+            { "text": "A company picnic" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman ask for?",
+          "options": [
+            { "text": "A guest list" },
+            { "text": "A dessert recipe" },
+            { "text": "A business card" },
+            { "text": "A promotional code" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man recommend doing?",
+          "options": [
+            { "text": "Returning some merchandise" },
+            { "text": "Watching a video" },
+            { "text": "Creating an account" },
+            { "text": "Reading a review" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+
+    {
+      "range": "35-37",
+      "audio": "audio/test1-segment35-37.mp3",
+      "transcript": "Man: I'd like to finish calculating the company's expense reports for the month. Have you finished reviewing the travel reimbursement forms from all the departments?\nWoman: I'm almost done, but I have a question about a hotel receipt from one of our employees.\nMan: What's the problem?\nWoman: Well, our policy is for employees to stay at a hotel that's on our list of approved accommodations. This one isn't on the list.\nMan: Who submitted the receipt?\nWoman: Moritz Ziegler, one of our sales representatives.\nMan: Hmm. He's a new employee and may have forgotten the policy. As a supervisor, I can approve the expense this one time.",
+      "questions": [
+        {
+          "text": "What department do the speakers most likely work in?",
+          "options": [
+            { "text": "Accounting" },
+            { "text": "Research and development" },
+            { "text": "Maintenance" },
+            { "text": "Marketing" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What problem does the woman mention?",
+          "options": [
+            { "text": "A report has not been submitted." },
+            { "text": "An invoice is not accurate." },
+            { "text": "A policy has not been followed." },
+            { "text": "An order has not been delivered." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Delete an electronic file" },
+            { "text": "Authorize a reimbursement" },
+            { "text": "Set up a sales meeting" },
+            { "text": "Review a spreadsheet" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/test1-segment38-40.mp3",
+      "transcript": "Man: Good morning, Damilola. How's everything up here on deck?\nWoman: Hi, Pedro. It was an uneventful night, and our cargo ship still hasn't moved yet.\nMan: Hmm, I hope the fog over the harbor lifts soon.\nWoman: Yeah, me too. The ship won't be able to leave until the weather improves.\nMan: I hope we won't get too far behind schedule. I'll be sure to call the port authority soon for an update on when we'll be cleared to leave.\nWoman: Sounds good.",
+      "questions": [
+        {
+          "text": "What industry do the speakers most likely work in?",
+          "options": [
+            { "text": "Shipping" },
+            { "text": "Manufacturing" },
+            { "text": "Hospitality" },
+            { "text": "Meteorology" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What is the reason for a delay?",
+          "options": [
+            { "text": "A schedule was written incorrectly." },
+            { "text": "Some equipment is not properly set up." },
+            { "text": "Weather conditions are poor." },
+            { "text": "Several staff members are absent." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Update a shift schedule" },
+            { "text": "Clear a work space" },
+            { "text": "Complete a checklist" },
+            { "text": "Place a call" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+
+    {
+      "range": "41-43",
+      "audio": "audio/test1-segment41-43.mp3",
+      "transcript": "Woman: Hi. I've made a reservation to meet with some clients for lunch today. It's under Cohen.\nMan: Oh, yes. I see your reservation. Welcome, Ms. Cohen.\nWoman: I know I asked to be seated on your beautiful terrace, but it's very hot today.\nMan: Hmm. I can seat you at table four inside. Do you mind waiting a few minutes?\nWoman: Not at all. By the way, your parking area's nearly full. Where can I tell my clients to park?\nMan: Our customers can park for free in the garage across the street. Our cashier will stamp their parking tickets.\nWoman: Oh, great. Thanks. I'll call them and let them know.",
+      "questions": [
+        {
+          "text": "Why is the woman at the restaurant?",
+          "options": [
+            { "text": "To celebrate a retirement" },
+            { "text": "To perform an inspection" },
+            { "text": "To meet with some clients" },
+            { "text": "To write an article" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman want to change?",
+          "options": [
+            { "text": "She is unable to accept an invitation." },
+            { "text": "A cooling system is not working." },
+            { "text": "A meeting will end soon." },
+            { "text": "She wants to change a seating request." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man say about a parking garage?",
+          "options": [
+            { "text": "It is free for customers." },
+            { "text": "It is under construction." },
+            { "text": "It closes soon." },
+            { "text": "It offers monthly contracts." }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/test1-segment44-46.mp3",
+      "transcript": "Woman: Thank you both for coming here today to demonstrate your company's new compact printer. I know the store will be busy because we're having a big sale on laptop computers and tablets.\nMan: We're happy to be here. Our printers are perfect for students or people with home offices who may have limited space. My partner, Murat, will be setting up the printer station.\nMurat: Yes—where can I put our demonstration table?\nWoman: I'll show you the area. Also, if you brought any brochures with you, it'll be helpful to put those out for people to take.",
+      "questions": [
+        {
+          "text": "Where does the woman most likely work?",
+          "options": [
+            { "text": "At a university" },
+            { "text": "At a publishing company" },
+            { "text": "At an electronics store" },
+            { "text": "At a grocery store" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does Murat ask about?",
+          "options": [
+            { "text": "How much an item costs" },
+            { "text": "When an event will begin" },
+            { "text": "How many people will participate" },
+            { "text": "Where to set up some equipment" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman suggest doing?",
+          "options": [
+            { "text": "Offering a discount" },
+            { "text": "Displaying informational materials" },
+            { "text": "Holding a contest" },
+            { "text": "Visiting a registration table" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/test1-segment47-49.mp3",
+      "transcript": "Woman: Gizem and Hector, I'm very pleased with the sales of our brands of cakes, pies, and cookies this past holiday season. Any thoughts on what we should be concentrating on going forward?\nWoman 2: The biggest trend right now is the reduction of sugar. The public wants healthier products, but the same great taste. That'll be our biggest challenge.\nMan: One of our ingredient suppliers recently started offering a sweetener made entirely from natural ingredients.\nWoman: Are there similar ones on the market? And how do they compare?\nMan: I'd have to do some investigation to find out more about that. I have some time available tomorrow afternoon.",
+      "questions": [
+        {
+          "text": "What type of industry do the speakers most likely work in?",
+          "options": [
+            { "text": "Textile manufacturing" },
+            { "text": "Food production" },
+            { "text": "Health care" },
+            { "text": "Hospitality" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What business challenge are the speakers discussing?",
+          "options": [
+            { "text": "Lack of qualified personnel" },
+            { "text": "Rising production costs" },
+            { "text": "Changes in consumer preferences" },
+            { "text": "Increased competition" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Research more information" },
+            { "text": "Negotiate a discount" },
+            { "text": "Upgrade some machinery" },
+            { "text": "Train a new employee" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/test1-segment50-52.mp3",
+      "transcript": "Man: Hi, Bianca. I'm calling to see if you'd have time to work on a project for my marketing firm. We've expanded a lot in the past year, and we need some help.\nWoman: Thanks for thinking of me. What type of work would I be doing?\nMan: Well, we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.\nWoman: Oh, I have experience with that. Why don't you send me a detailed description of the work? That'll give me an idea of how much time this project will take.",
+      "questions": [
+        {
+          "text": "Why is the man calling?",
+          "options": [
+            { "text": "To explain a business merger" },
+            { "text": "To describe a new company policy" },
+            { "text": "To offer the woman a work assignment" },
+            { "text": "To invite the woman to speak at a conference" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say a client is interested in doing?",
+          "options": [
+            { "text": "Purchasing another business" },
+            { "text": "Finding a new office space" },
+            { "text": "Revising a budget proposal" },
+            { "text": "Creating a marketing campaign" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman ask the man to send?",
+          "options": [
+            { "text": "A project description" },
+            { "text": "An event invitation" },
+            { "text": "Some social media links" },
+            { "text": "Some contact information" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/test1-segment53-55.mp3",
+      "transcript": "Woman: Hey, Koji? We were about to pack van number five for the music festival when we noticed it's got a flat tire.\nMan: Oh. That's not good.\nWoman: We're supposed to get there by eleven to set up lunch for the performers. Is there another van we can take?\nMan: Let me see what's available. We've got a lot of catering jobs today. Ah, yes—we can use van number three. Do you need help loading?\nWoman: Yes, thanks. The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.\nMan: All right; I can help with that.",
+      "questions": [
+        {
+          "text": "What problem does the woman mention?",
+          "options": [
+            { "text": "A vehicle is out of service." },
+            { "text": "An employee is late." },
+            { "text": "A shipment was damaged." },
+            { "text": "Traffic is heavy." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a recording studio" },
+            { "text": "At a catering company" },
+            { "text": "At a radio station" },
+            { "text": "At a car dealership" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say he will do next?",
+          "options": [
+            { "text": "Arrange for a car repair" },
+            { "text": "Order some kitchen supplies" },
+            { "text": "Carry some items" },
+            { "text": "Offer a refund" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/test1-segment56-58.mp3",
+      "transcript": "Man: Thanks for taking my call. As I mentioned in my e-mail, I'm interested in working in your field. But I'm talking to some professionals first so I can find out more about it.\nWoman: Happy to help.\nMan: So how did you get your start?\nWoman: Oh, my family always subscribed to three newspapers. So I always thought the news was important. At my university, I joined the newspaper and eventually worked my way up to being an editor.\nMan: Wow. Is it true that people in the news business work very long hours? So what's your schedule like?",
+      "questions": [
+        {
+          "text": "Why is the man calling the woman?",
+          "options": [
+            { "text": "To plan a company event" },
+            { "text": "To confirm a work deadline" },
+            { "text": "To discuss a career path" },
+            { "text": "To accept a job offer" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Who most likely is the woman?",
+          "options": [
+            { "text": "A newspaper editor" },
+            { "text": "A university professor" },
+            { "text": "A delivery person" },
+            { "text": "A professional actor" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the woman most likely do next?",
+          "options": [
+            { "text": "Negotiate a contract" },
+            { "text": "Explain an office policy" },
+            { "text": "Review a résumé" },
+            { "text": "Describe a work schedule" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/test1-segment59-61.mp3",
+      "transcript": "Man: Hi, Karen! I just read the article on the company Web site about the proposed merger with QZ Corporation. It looks like we're going ahead with it.\nWoman: There would be a lot of advantages to merging operations, although they also talked about it last year.\nMan: I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. Now it looks like we won't be relocating.\nWoman: Well, I really don't want to move, so that's a relief.",
+      "questions": [
+        {
+          "text": "What are the speakers mainly discussing?",
+          "options": [
+            { "text": "A new transportation route" },
+            { "text": "A company merger" },
+            { "text": "A public relations initiative" },
+            { "text": "A medical facility design" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why does the woman say, \"they also talked about it last year\"?",
+          "options": [
+            { "text": "To express doubt" },
+            { "text": "To explain a process" },
+            { "text": "To make a recommendation" },
+            { "text": "To update some information" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman want to avoid?",
+          "options": [
+            { "text": "Paying a certification fee" },
+            { "text": "Training additional staff" },
+            { "text": "Upgrading some technology" },
+            { "text": "Relocating to another city" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/test1-segment62-64.mp3",
+      "image": "images/T1_6264.png",
+      "transcript": "Man: Thanks for calling Customized Concepts. How can I help you?\nWoman: My company wants to give every employee a gift, something useful but not too big. Since we're about to host our annual staff basketball tournament, I thought a water bottle might be good.\nMan: We carry a few drink containers. If you're at our Web site, you'll see them under the Lifestyle tab.\nWoman: Let me pull it up now... All right.\nMan: I recommend the metal bottle with the wide-mouthed lid. It's easier to clean than the one with the straw.\nWoman: OK, thanks. And you could put our company logo on it, right?\nMan: Yes. You'll just need to send me the graphic file.\nWoman: I can do that.",
+      "questions": [
+        {
+          "text": "Who is a gift for?",
+          "options": [
+            { "text": "Donors" },
+            { "text": "Volunteers" },
+            { "text": "Employees" },
+            { "text": "Clients" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. What is the price of the item the man recommends?",
+          "options": [
+            { "text": "$21" },
+            { "text": "$18" },
+            { "text": "$24" },
+            { "text": "$15" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What is the woman going to send to the man?",
+          "options": [
+            { "text": "A graphic file" },
+            { "text": "A list of names" },
+            { "text": "A delivery address" },
+            { "text": "An account number" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/test1-segment65-67.mp3",
+      "image": "images/T1_6567.png",
+      "transcript": "Woman: Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\nMan: That's great. But, unfortunately, we have to make one change. The drawing by Claudia Hoffman will no longer be in the exhibit. There was a scheduling mix-up, and it was promised to another museum starting next week.\nWoman: Oh, that's too bad. That was one of my favorite pieces. Will you put anything in its place?\nMan: No. We'll just remove it.\nWoman: OK, then I'll make that change to the audio-guide recording. I'll do that right away.",
+      "questions": [
+        {
+          "text": "What type of art will be displayed in an exhibit?",
+          "options": [
+            { "text": "Clay sculptures" },
+            { "text": "Oil paintings" },
+            { "text": "Black-and-white photographs" },
+            { "text": "Pencil drawings" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. Which piece of artwork will no longer be included?",
+          "options": [
+            { "text": "A Careful Glance" },
+            { "text": "Promises" },
+            { "text": "Stormy Sea" },
+            { "text": "The Moment" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman say she will do right away?",
+          "options": [
+            { "text": "Speak with an artist" },
+            { "text": "Edit a recording" },
+            { "text": "Clean a gallery space" },
+            { "text": "Greet some visitors" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/test1-segment68-70.mp3",
+      "image": "images/T1_6870.png",
+      "transcript": "Man: I'm glad we were assigned to cover the press conference earlier today. I counted seven other major media networks there, in addition to ours.\nWoman: Well, the offshore wind industry is going to transform the way this region gets its power.\nMan: Agreed. Let's compare our facts before we start writing.\nWoman: So the largest cluster of wind turbines—off the coast of Winston—is already built. The other sites are at different stages of construction, though Lanchester is also close to being done.\nMan: Right. And I think it's crucial for us to focus on how many new jobs related to assembling and maintaining the turbines are opening up in the area as a result of this.",
+      "questions": [
+        {
+          "text": "Who most likely are the speakers?",
+          "options": [
+            { "text": "Urban planners" },
+            { "text": "Journalists" },
+            { "text": "Engineers" },
+            { "text": "Environmental scientists" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Look at the graphic. Which site has already been completed?",
+          "options": [
+            { "text": "Site A" },
+            { "text": "Site B" },
+            { "text": "Site C" },
+            { "text": "Site D" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man suggest focusing on?",
+          "options": [
+            { "text": "Work opportunities" },
+            { "text": "Wind turbine costs" },
+            { "text": "Supply chain issues" },
+            { "text": "Power capacity" }
+          ],
+          "correct": "A"
+        }
+      ]
+    }
+  ]
+}

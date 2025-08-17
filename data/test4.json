@@ -1,0 +1,492 @@
+{
+  "title": "Bài Test 4",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test04_32-34.mp3",
+      "transcript": "W-Am: Excuse me, but wasn't the ferry to Osaka supposed to leave at ten o'clock?\nM-Cn: Yes, but the port authority has suspended all marine traffic due to rough water.\nW-Am: I see. Does that mean ferries are canceled all day?\nM-Cn: This storm is expected to pass in about three hours. But operations should return to normal after that. Your ticket will be good until midnight.\nW-Am: OK. Then I guess I'll grab some lunch nearby.\nM-Cn: I highly recommend Mary's Café for sandwiches and soup.",
+      "questions": [
+        {
+          "text": "Where most likely are the speakers?",
+          "options": [
+            { "text": "At a ferry terminal" },
+            { "text": "At a swimming area" },
+            { "text": "At a shopping mall" },
+            { "text": "At a restaurant" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What problem does the man mention?",
+          "options": [
+            { "text": "Some repairs are needed." },
+            { "text": "A business is understaffed." },
+            { "text": "The weather is bad." },
+            { "text": "Some tickets are sold out." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will the woman do next?",
+          "options": [
+            { "text": "Read a book" },
+            { "text": "Get a meal" },
+            { "text": "Watch a movie" },
+            { "text": "Go to a hotel" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test04_35-37.mp3",
+      "transcript": "W-Br: Good morning. Are you looking for any particular library book, magazine, or newspaper?\nM-Cn: Actually, no. I'm here because I got an e-mail this morning telling me that I have an overdue book. But I returned it to the after-hours bin last night.\nW-Br: Sometimes a book gets returned and put back on the shelves without being entered into the system first. I can take a look. Can you tell me the title?",
+      "questions": [
+        {
+          "text": "Who most likely is the woman?",
+          "options": [
+            { "text": "An author" },
+            { "text": "A librarian" },
+            { "text": "A bookseller" },
+            { "text": "An event organizer" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say happened this morning?",
+          "options": [
+            { "text": "He received an e-mail notification." },
+            { "text": "He applied for a job online." },
+            { "text": "He lost a receipt." },
+            { "text": "He made a delivery." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman offer to do?",
+          "options": [
+            { "text": "Attend an event" },
+            { "text": "Fill out an online form" },
+            { "text": "Place an order" },
+            { "text": "Search for an item" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test04_38-40.mp3",
+      "transcript": "M-Au: Hi. I'm Malik. I talked to you this morning on the phone about a price quote for some painting you want done.\nW-Br: Oh, hi. Come in. Yes, I want to change the color in the dining room to something lighter.\nM-Au: Not a problem. But do want to stress that the quote may be higher than you expected because going from a darker color to a lighter one requires more than one coat of paint.\nW-Br: I understand. And will you move the table and chairs out of the room before you start?\nM-Au: That shouldn't be necessary. We can cover them with a drop cloth.",
+      "questions": [
+        {
+          "text": "What type of business does the man most likely own?",
+          "options": [
+            { "text": "A moving company" },
+            { "text": "A furniture manufacturer" },
+            { "text": "A painting company" },
+            { "text": "A catering service" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What point does the man emphasize?",
+          "options": [
+            { "text": "A deposit is required before work can begin." },
+            { "text": "A price may be higher than expected." },
+            { "text": "A discount is available for a limited time." },
+            { "text": "A schedule cannot be changed easily." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman ask about?",
+          "options": [
+            { "text": "Signing a contract" },
+            { "text": "Purchasing specialized tools" },
+            { "text": "Moving some furniture" },
+            { "text": "Seeing some samples" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test04_41-43.mp3",
+      "transcript": "W-Am: Hi. This is my first time in here. Nice place! Looks like you've got lots of state-of-the-art equipment.\nM-Au: Yes, we just opened this week. All the exercise bikes, treadmills, and workout stations that you see are brand-new.\nW-Am: Great! I'm considering joining. My office is right around the corner.\nM-Au: Well, here's a brochure with a description of our membership levels. I'm happy to answer any questions.\nW-Am: Thanks. I do like to swim a few times a week. Do you have a pool?\nM-Au: We do. Why don't we start by walking around so I can show you all of our facilities?",
+      "questions": [
+        {
+          "text": "Where does the man work?",
+          "options": [
+            { "text": "At a community park" },
+            { "text": "At a fitness center" },
+            { "text": "At a public beach" },
+            { "text": "At a sports equipment store" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What is the purpose of the woman's visit?",
+          "options": [
+            { "text": "She is applying for a job." },
+            { "text": "She has a complaint." },
+            { "text": "She needs specific directions." },
+            { "text": "She is interested in a membership." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the woman most likely do next?",
+          "options": [
+            { "text": "Join a team" },
+            { "text": "Go on a tour" },
+            { "text": "Make a phone call" },
+            { "text": "Fill out an application" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test04_44-46.mp3",
+      "transcript": "M-Cn: Hello. What brings you into our leasing office today?\nW-Am: Hi. I currently live in unit 217, but I'm wondering if there are any larger units available to rent in the building.\nM-Cn: Let me see. Apartment 410 is quite large, and the lease on it ends this November. It's a thousand per month. Does that interest you?\nW-Am: I did just get promoted at work recently, so I can afford to spend more. So, that won't be a problem.\nM-Cn: Great. I'll call the current tenant and we can figure out a time for a viewing.",
+      "questions": [
+        {
+          "text": "Who most likely is the man?",
+          "options": [
+            { "text": "A janitor" },
+            { "text": "A property manager" },
+            { "text": "A carpenter" },
+            { "text": "An interior designer" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman say recently happened?",
+          "options": [
+            { "text": "She earned a degree." },
+            { "text": "She won an award." },
+            { "text": "She got a promotion." },
+            { "text": "She transferred to a new location." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will the man do next?",
+          "options": [
+            { "text": "Make a phone call" },
+            { "text": "Prepare a contract" },
+            { "text": "Drop off a key" },
+            { "text": "Log some work hours" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test04_47-49.mp3",
+      "transcript": "M-Au: Hello, Ms. Bajaj. I'm glad we have a chance to meet today to discuss your business. What's your company's main goal?\nW-Br: Well, recently, my craft supply store has started receiving a lot of online orders. It's important that I get feedback from those customers about the products that I'm selling.\nM-Au: We can design an online survey for you. It's automatically e-mailed out to your customers a week after their order is delivered. We've had a lot of success getting people to respond to those.\nW-Br: That's a great idea. Then perhaps I could offer a future discount to any customer who completes the survey.",
+      "questions": [
+        {
+          "text": "According to the woman, what has recently happened at her business?",
+          "options": [
+            { "text": "Customers have complained." },
+            { "text": "Inspections have been conducted." },
+            { "text": "Online orders have increased." },
+            { "text": "Shipments have been incomplete." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What can the man's company do?",
+          "options": [
+            { "text": "Provide safety training" },
+            { "text": "Post demonstration videos" },
+            { "text": "Acquire more warehouse space" },
+            { "text": "Create customer surveys" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman say she could offer her customers?",
+          "options": [
+            { "text": "A discount" },
+            { "text": "Expedited shipping" },
+            { "text": "Free product samples" },
+            { "text": "A personal consultation" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test04_50-52.mp3",
+      "transcript": "M-Au: Hello. I'm from District Flower Store, and I have your centerpiece order.\nM-Cn: Let me get the hotel's event manager here; she's the one that ordered. Yuliya? You have a delivery from District Flower Store at reception.\nW-Am: Hi! I'm glad you're early. The wedding's this evening, but we're already setting up the ballroom.\nM-Au: I'll need you to acknowledge receipt. Could you sign here? And then, where should I unload your calla lily centerpieces?\nW-Am: Calla lilies? I ordered lilacs for the wedding centerpieces!\nM-Au: Oh, I wouldn't know. I just deliver.\nW-Am: Well, let me call your boss. We need this sorted out right away.",
+      "questions": [
+        {
+          "text": "Where most likely are the speakers?",
+          "options": [
+            { "text": "At a farm" },
+            { "text": "At a landscaping company" },
+            { "text": "At a hotel" },
+            { "text": "At a catering firm" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What type of event is going to take place?",
+          "options": [
+            { "text": "A wedding" },
+            { "text": "A flower exposition" },
+            { "text": "A grand opening" },
+            { "text": "A birthday party" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman say she will do?",
+          "options": [
+            { "text": "Sign a receipt" },
+            { "text": "Adjust a schedule" },
+            { "text": "Add items to an order" },
+            { "text": "Call a supervisor" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test04_53-55.mp3",
+      "transcript": "M-Cn: Excuse me, Ms. Campbell. My engineer, Adisa, is still on your roof, but I just wanted to let you know we're almost done with the inspection.\nW-Br: How does everything look?\nM-Cn: Oh, here's Adisa now. He can answer that.\nM-Au: I conducted a thorough inspection. There's no structural damage. All of the support beams are intact, but we'll have to replace some of the shingles that were blown away in the storm.\nW-Br: Well that's a relief. I was worried that I'd need major repairs.\nM-Au: I'm afraid you'll have to close your store while we replace the shingles. But we'll be able to finish in one day.\nM-Cn: Does Tuesday work for you?\nW-Br: That's fine.",
+      "questions": [
+        {
+          "text": "What kind of business do the men most likely work for?",
+          "options": [
+            { "text": "A fencing company" },
+            { "text": "A landscaping service" },
+            { "text": "A roofing company" },
+            { "text": "An auto repair shop" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why is the woman relieved?",
+          "options": [
+            { "text": "Some damage is minor." },
+            { "text": "A delivery arrived early." },
+            { "text": "Customer reviews are positive." },
+            { "text": "The weather forecast is good." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the woman do on Tuesday?",
+          "options": [
+            { "text": "Wash her car" },
+            { "text": "Close her store" },
+            { "text": "Take some measurements" },
+            { "text": "Look at some material samples" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test04_56-58.mp3",
+      "transcript": "M-Au: Hi, Erina. I'm sorry about missing the morning meeting! My commute was horrendous.\nW-Am: No worries. The meeting notes will be sent out. What happened?\nM-Au: The Metro system's renovating some station platforms, and it added an extra half hour to my commute. Trains in both directions are only using one track, and the train's my only option!\nW-Am: Well, there is a rapid-transit bus service.\nM-Au: I wasn't aware of that. I'm still new to this city. How do I get more information?\nW-Am: I'll send you links to their Web site and system map.",
+      "questions": [
+        {
+          "text": "Why does the man apologize?",
+          "options": [
+            { "text": "He missed a meeting." },
+            { "text": "He has a poor Internet connection." },
+            { "text": "He failed to complete an assignment." },
+            { "text": "He lost his employee badge." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Why does the woman say, \"Well, there is a rapid-transit bus service\"?",
+          "options": [
+            { "text": "To praise improvements to a system" },
+            { "text": "To correct a mistaken assumption" },
+            { "text": "To express dissatisfaction" },
+            { "text": "To justify a decision" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the woman do next?",
+          "options": [
+            { "text": "Download a ticket" },
+            { "text": "Pick up some clients" },
+            { "text": "Activate a key card" },
+            { "text": "Forward some Web-site links" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test04_59-61.mp3",
+      "transcript": "M-Cn: Hello, Silvia. Good to see you again. My consultancy firm has been working hard to help you grow your clothing company.\nW-Br: Thanks. I never expected so much attention for my clothing designs, but I'm so pleased with the reactions.\nM-Cn: OK. What do you think about approaching Regents department stores?\nW-Br: They usually market to a younger clientele.\nM-Cn: I see. Let me get you a list of other stores we also had in mind.",
+      "questions": [
+        {
+          "text": "Who is the woman?",
+          "options": [
+            { "text": "An architect" },
+            { "text": "A clothing designer" },
+            { "text": "A construction manager" },
+            { "text": "A department store director" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why does the woman say, \"They usually market to a younger clientele\"?",
+          "options": [
+            { "text": "To reject a suggestion" },
+            { "text": "To justify a decision" },
+            { "text": "To express disappointment" },
+            { "text": "To ask for clarification" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say he will give the woman?",
+          "options": [
+            { "text": "An area map" },
+            { "text": "A list of businesses" },
+            { "text": "Some photographs" },
+            { "text": "Some measurements" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test04_62-64.mp3",
+      "image": "images/T4_6264.png",
+      "transcript": "W-Am: Luis, I noticed something while I was directing yesterday's rehearsal. I had a problem while I was trying to give some directions to the actors during act three. I wanted to ask you about it since you're in charge of lighting.\nM-Cn: Sure. What is it?\nW-Am: One of the footlights at the front of the stage was flickering, which was distracting. It made it hard to see the actors' faces and costumes. Can you do something to fix it?\nM-Cn: Actually, I've already ordered a replacement. It should be here tomorrow.\nW-Am: Great. Thanks. I can't believe opening night is next week. Everyone has put so much work into the show-it'll be great to have an audience.",
+
+      "questions": [
+        {
+          "text": "Look at the graphic. Who is the woman?",
+          "options": [
+            { "text": "Liliana Flores" },
+            { "text": "Svetlana Popova" },
+            { "text": "Lauren Campbell" },
+            { "text": "So-Jin Park" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What problem do the speakers discuss?",
+          "options": [
+            { "text": "Some equipment is not working." },
+            { "text": "Some costumes are not ready." },
+            { "text": "Some music is distracting." },
+            { "text": "An actor is late." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will happen next week?",
+          "options": [
+            { "text": "A playwright will attend a show." },
+            { "text": "Publicity photos will be taken." },
+            { "text": "A play will open." },
+            { "text": "A dress rehearsal will be held." }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test04_65-67.mp3",
+      "image": "images/T4_6567.png",
+      "transcript": "M-Au: Hey, Hiroko. I got the e-mail invite to the company retreat. I'm surprised that it's in June this year, instead of September.\nW-Br: Yeah, we changed the dates so we could try out this venue. I toured it last month and was really impressed. The rooms especially are so comfortable. There weren't any openings in September, though.\nM-Au: I'm sure it'll be worth the change. Your team in Human Resources plans great events.\nW-Br: Here, I just pulled up their Web site. Take a look. Staff can choose one of these activities on the second day of the retreat.\nM-Au: I've never been kayaking. This looks like a good chance to try it.",
+
+      "questions": [
+        {
+          "text": "Why is the man surprised?",
+          "options": [
+            { "text": "A new vacation policy was announced." },
+            { "text": "A group is larger than expected." },
+            { "text": "A price has increased." },
+            { "text": "A date has been changed." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman like about a venue?",
+          "options": [
+            { "text": "The comfortable rooms" },
+            { "text": "The food selection" },
+            { "text": "The views" },
+            { "text": "The fitness center" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. Who will lead the activity the man is interested in?",
+          "options": [
+            { "text": "Ketan Bora" },
+            { "text": "Beatriz Romero" },
+            { "text": "Arnaud Fournier" },
+            { "text": "Brandon Murray" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test04_68-70.mp3",
+      "image": "images/T4_6870.png",
+      "transcript": "W-Am: Nice to meet you. I'm Ling. Since it's our first day of filming for our TV documentary special, we're mainly going to capture general footage of your team at work.\nM-Cn: Great! We're working in quadrant two today. We've been finding lots of pottery, so you may capture us unearthing more.\nW-Am: I see. This excavation has been a lengthy process, right?\nM-Cn: It has. We'd actually hoped to be further along, but there've been lots of thunderstorms lately, which have slowed things down.",
+
+      "questions": [
+        {
+          "text": "What is the conversation mostly about?",
+          "options": [
+            { "text": "Organizing an exhibit" },
+            { "text": "Arranging a public tour" },
+            { "text": "Filming a documentary" },
+            { "text": "Requesting financial support" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Which part of the castle is being excavated today?",
+          "options": [
+            { "text": "The garden" },
+            { "text": "The kitchen" },
+            { "text": "The tower" },
+            { "text": "The great hall" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "According to the man, why has some work been delayed?",
+          "options": [
+            { "text": "An archaeological team is very small." },
+            { "text": "Weather conditions have been poor." },
+            { "text": "A source of funding was unavailable." },
+            { "text": "New volunteers required special training." }
+          ],
+          "correct": "B"
+        }
+      ]
+    }
+  ]
+}

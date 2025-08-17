@@ -1,0 +1,489 @@
+{
+  "title": "Bài Test 5",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test_05-32-34.mp3",
+      "transcript": "W-Br: Hi, Shenchao. I'm practicing my presentation in the conference room across the hall, and the projector in there keeps shutting off. I think it's overheating. Has this happened to you?\nM-Cn: Oh, that projector is old. It really needs to be replaced. If I were you, I'd just move to room 204 and practice there. Also, that room has a window. It's much nicer.\nW-Br: OK. Thanks.\nM-Cn: By the way, you'll need a special cable to connect to the control panel in that room. Here, you can use this one. Just leave it plugged in when you're finished.",
+      "questions": [
+        {
+          "text": "What problem does the woman describe?",
+          "options": [
+            { "text": "A room is not available." },
+            { "text": "A window will not open." },
+            { "text": "A projector is not working." },
+            { "text": "The weather has changed suddenly." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man suggest doing?",
+          "options": [
+            { "text": "Moving to a different room" },
+            { "text": "Calling a technician" },
+            { "text": "Canceling an event" },
+            { "text": "Ordering some supplies" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man hand to the woman?",
+          "options": [
+            { "text": "An umbrella" },
+            { "text": "Some keys" },
+            { "text": "A cable" },
+            { "text": "Some printouts" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test_05-35-37.mp3",
+      "transcript": "W-Am: Hi. I'm Amanda Hoffman, and I'm on the panel of publishing experts. I was told to check in here at the registration desk.\nM-Au: Yes, Ms. Hoffman. Welcome to the Portland Literary Conference. Here's your registration packet, which includes a gift card to thank you for participating.\nW-Am: Oh, thank you. Just to confirm, the panel discussion begins at three P.M., right?\nM-Au: Yes, but we do ask that all panel members arrive ten minutes beforehand. I hope you enjoy the conference!",
+      "questions": [
+        {
+          "text": "What industry does Amanda Hoffman work in?",
+          "options": [
+            { "text": "Hospitality" },
+            { "text": "Healthcare" },
+            { "text": "Publishing" },
+            { "text": "Information technology" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "According to the man, what is included in the registration packet?",
+          "options": [
+            { "text": "A map" },
+            { "text": "A gift card" },
+            { "text": "A schedule of events" },
+            { "text": "A certificate of attendance" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man tell the woman to do?",
+          "options": [
+            { "text": "Arrive early" },
+            { "text": "Pay a fee" },
+            { "text": "Wear a name badge" },
+            { "text": "Choose a menu option" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test_05-38-40.mp3",
+      "transcript": "W-Br: I'm looking for a gift for my brother's birthday party this weekend. He loves teas, and you have so many varieties!\nM-Cn: Well, I could recommend a quality brand if you know what type he enjoys.\nW-Br: Oh, I'm not sure. Hmm. Maybe I should get him a gift card so he can choose his own.\nM-Cn: That's a good idea.\nW-Br: I'll get one for 50 dollars. Do your cards have an expiration date?\nM-Cn: Yes. We ask that they be used within one year of purchase.",
+      "questions": [
+        {
+          "text": "What event will the woman attend this weekend?",
+          "options": [
+            { "text": "A wedding" },
+            { "text": "A birthday party" },
+            { "text": "A retirement dinner" },
+            { "text": "A graduation celebration" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man offer to do?",
+          "options": [
+            { "text": "Authorize free shipping" },
+            { "text": "Apply a discount" },
+            { "text": "Provide a sample" },
+            { "text": "Make a recommendation" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman ask about?",
+          "options": [
+            { "text": "An expiration date" },
+            { "text": "A manufacturer's guarantee" },
+            { "text": "The origin of a product" },
+            { "text": "The cost of a product" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test_05-41-43.mp3",
+      "transcript": "M-Au: Thanks for meeting with us, Ms. Raj. We're excited to learn about the product your company has developed for factories like ours.\nW-Am: I'm happy to tell you about it. It's an application to monitor factory machines. It identifies problems in operations and generates a report about the efficiency of each machine.\nM-Cn: That sounds great! We have about 100 machine operators here. How much training would be involved?\nW-Am: About an hour's worth. We provide a video with step-by-step instructions.\nM-Au: Excellent. That's good to know.",
+      "questions": [
+        {
+          "text": "Why is the woman visiting?",
+          "options": [
+            { "text": "To promote a product" },
+            { "text": "To sign a contract" },
+            { "text": "To tour a facility" },
+            { "text": "To inspect some equipment" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What did the woman's company design?",
+          "options": [
+            { "text": "A digital security system" },
+            { "text": "A device to lift heavy objects" },
+            { "text": "An application to monitor machines" },
+            { "text": "Protective clothing for workers" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman say her company can provide?",
+          "options": [
+            { "text": "A new client discount" },
+            { "text": "A training video" },
+            { "text": "An extended warranty" },
+            { "text": "Customer testimonials" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test_05-44-46.mp3",
+      "transcript": "W-Am: Hi. I'd like to go to the Baldwin Theater. The address is 91 Circle Drive.\nM-Cn: Sure, but did you know they're resurfacing Circle Drive? I just dropped someone off in that area.\nW-Am: Oh, really? I've got a ticket to a play, and the show starts at seven thirty. They don't let you in if you're late.\nM-Cn: Well, let me see. I can turn onto Felton Street and cut over to Lancaster Drive. It's a little out of the way, but it'll get you close to the theater.",
+      "questions": [
+        {
+          "text": "Who most likely is the man?",
+          "options": [
+            { "text": "A theater employee" },
+            { "text": "A taxi driver" },
+            { "text": "A train conductor" },
+            { "text": "A construction worker" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What is causing a problem?",
+          "options": [
+            { "text": "A truck is too heavy." },
+            { "text": "An event has been delayed." },
+            { "text": "A parking area is full." },
+            { "text": "A road is closed." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Ask for a refund" },
+            { "text": "Take a different route" },
+            { "text": "Postpone a trip" },
+            { "text": "File a complaint" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test_05-47-49.mp3",
+      "transcript": "W-Br: Do you have a minute to discuss the budget for the upcoming Vancouver meeting? I've looked over the travel requests you submitted for your team. Last year we sent only two representatives.\nM-Au: Ms. Tamura has just given us approval to send three. In fact, the clients are looking to expand their online service options, and the third representative we're bringing is particularly knowledgeable about that.\nW-Br: OK. I guess we'll have to find savings somewhere else, then.\nM-Au: I've already looked into some new meeting venues. The Renova Hotel is offering discounted corporate rates this month.",
+      "questions": [
+        {
+          "text": "Why does the woman say, \"Last year we sent only two representatives\"?",
+          "options": [
+            { "text": "To explain a delay" },
+            { "text": "To compliment a team" },
+            { "text": "To point out that an event was unsuccessful" },
+            { "text": "To question a decision" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "According to the man, what do some clients want to do?",
+          "options": [
+            { "text": "Increase their online offerings" },
+            { "text": "Obtain additional financing" },
+            { "text": "Open a new office" },
+            { "text": "Recruit more employees" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "According to the man, what is the Renova Hotel offering this month?",
+          "options": [
+            { "text": "A new shuttle service" },
+            { "text": "A discount for businesses" },
+            { "text": "A flexible cancellation policy" },
+            { "text": "Complimentary meals" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test_05-50-52.mp3",
+      "transcript": "W-Am: Good morning. I wanted to meet today to discuss the recent decline in our museum's ticket sales. You're the outreach coordinator, so I'm hoping you might have some ideas on how we can attract more community involvement.\nM-Cn: Well, I recently read an article about a museum in Chicago that has a room where visitors can paint on the walls. It's become very popular. We could try it here—we have that huge room on the third floor that isn't being used.\nW-Am: That's a great idea. Can you draft a list of the supplies we would need to make sure we have the budget for them?",
+      "questions": [
+        {
+          "text": "What problem does the woman mention?",
+          "options": [
+            { "text": "A decrease in ticket sales" },
+            { "text": "A lack of exhibition space" },
+            { "text": "A colleague's resignation" },
+            { "text": "A damaged painting" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man suggest doing?",
+          "options": [
+            { "text": "Relocating an exhibit" },
+            { "text": "Consulting a specialist" },
+            { "text": "Adding security measures" },
+            { "text": "Introducing a new activity" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the man most likely do next?",
+          "options": [
+            { "text": "Write a press release" },
+            { "text": "Attend a budget meeting" },
+            { "text": "Make a list of supplies" },
+            { "text": "Plan a site visit" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test_05-53-55.mp3",
+      "transcript": "W-Br: Thilo, this is Ms. Gao, a new customer. She's purchasing an upholstered sofa. We just walked around our showroom, and she's decided on our Hudson model.\nM-Cn: One of our best sellers!\nW-Am: It is really comfortable.\nW-Br: Can you assist her with the paperwork for our payment plan?\nM-Cn: Sure. Happy to help you, Ms. Gao. Are you getting the standard fabric?\nW-Am: No—I'd like to select a custom fabric.\nM-Cn: Just so you know, the price will increase some with a custom order.\nW-Am: I think it's worth the extra cost. It'll really brighten up my living room.\nM-Cn: Wonderful. Now in order to set up a payment plan, I'll need to see some identification. A driver's license will do.",
+      "questions": [
+        {
+          "text": "Where most likely are the speakers?",
+          "options": [
+            { "text": "At a clothing factory" },
+            { "text": "At a bookstore" },
+            { "text": "At a tailor's shop" },
+            { "text": "At a furniture store" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "According to the man, why will a product cost more?",
+          "options": [
+            { "text": "It includes an extended warranty." },
+            { "text": "It is a custom order." },
+            { "text": "A rebate has expired." },
+            { "text": "Shipping will be expedited." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man request?",
+          "options": [
+            { "text": "A purchase receipt" },
+            { "text": "A delivery address" },
+            { "text": "A form of identification" },
+            { "text": "An account number" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test_05-56-58.mp3",
+      "transcript": "W-Am: Good morning, Mr. Tong. I'm here to check on my order. How are the chairs coming along?\nM-Cn: The machines have been assembling them. They're almost ready. Right over here.\nW-Am: Wow, they look so nice!\nM-Cn: Look at the curved shape of the back. The only way you can get that unique shape is by means of the specialized laser we use.\nW-Am: Amazing! Can I also see the pullout sofa?\nM-Cn: Not right now. It's being treated with mineral oil. But later today I should be able to take a photo and send it to you.",
+      "questions": [
+        {
+          "text": "Where most likely are the speakers?",
+          "options": [
+            { "text": "At a hotel" },
+            { "text": "At a factory" },
+            { "text": "At a retail store" },
+            { "text": "At a trade show" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What feature does the man emphasize about some chairs?",
+          "options": [
+            { "text": "The color" },
+            { "text": "The price" },
+            { "text": "The shape" },
+            { "text": "The durability" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do later?",
+          "options": [
+            { "text": "Modify a design" },
+            { "text": "E-mail a contract" },
+            { "text": "Create an invoice" },
+            { "text": "Send a photo" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test_05-59-61.mp3",
+      "transcript": "M-Au: Hi, So-Jin. I just heard that Ms. Yoon is retiring next month.\nW-Br: I'll be sorry to see her go. She was my mentor when I first joined the firm, and we've worked on dozens of projects together.\nM-Au: It's a bit hard to imagine our sales team without her. Has anybody approached you about leading the team after she's gone?\nW-Br: Yes, and I've thought about it. It's a big step up, even for someone like me who's worked in Sales for eight years. And Human Resources hasn't even posted the job description yet.\nM-Au: Well, we need someone with experience.",
+      "questions": [
+        {
+          "text": "What will happen next month?",
+          "options": [
+            { "text": "An award will be given." },
+            { "text": "A new product will launch." },
+            { "text": "A colleague will retire." },
+            { "text": "An office will relocate." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What department do the speakers work in?",
+          "options": [
+            { "text": "Sales" },
+            { "text": "Human Resources" },
+            { "text": "Legal" },
+            { "text": "Accounting" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man imply when he says, \"we need someone with experience\"?",
+          "options": [
+            { "text": "The team has grown very quickly." },
+            { "text": "The woman should apply for a job." },
+            { "text": "A job description should be revised." },
+            { "text": "A new manager is not experienced enough." }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test_05-62-64.mp3",
+      "image": "images/T5_6264.png",
+      "transcript": "W-Am: Rajesh, it was nice to see you here in New York again this year.\nM-Cn: Same here. I look forward to attending the Theater Technology Conference again next year.\nW-Am: I really enjoyed your talk, especially the information you provided on acoustics. Is it published anywhere? I'd like to have a closer look.\nM-Cn: Actually, it is. You can find the article in last November's issue of Theater Sound. It's posted online.\nW-Am: Great. I'll look it up.\nM-Cn: Oh my train leaves in fourteen minutes. I have to get going. Safe travels, Camille!",
+      "questions": [
+        {
+          "text": "Why are the speakers in New York?",
+          "options": [
+            { "text": "They saw a play." },
+            { "text": "They attended a conference." },
+            { "text": "They met with some clients." },
+            { "text": "They viewed some real estate." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman ask the man about?",
+          "options": [
+            { "text": "Locating some information" },
+            { "text": "Applying for a position" },
+            { "text": "Opening a branch office" },
+            { "text": "Making a reservation" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. Where will the man travel to next?",
+          "options": [
+            { "text": "Shady Grove" },
+            { "text": "Braddock Bay" },
+            { "text": "Largo" },
+            { "text": "Ashburn" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test_05-65-67.mp3",
+      "image": "images/T5_6567.png",
+      "transcript": "M-Cn: Welcome to Orlando's Deli. If you'd like to try one of our daily specials, they're on the board behind me.\nW-Br: Wow, that's a great menu. The vegetable curry looks good. Is it spicy?\nM-Cn: No, it's very mild—but we just sold out, unfortunately.\nW-Br: In that case, I'll have the lasagna.\nM-Cn: Great choice. By the way, we just opened our new patio this week in case you'd like to sit outside.\nW-Br: Actually, it is a beautiful day. And your patio looks lovely.",
+      "questions": [
+        {
+          "text": "What does the woman ask the man about?",
+          "options": [
+            { "text": "Whether a coupon is valid" },
+            { "text": "Whether a food is spicy" },
+            { "text": "Whether a drink is included" },
+            { "text": "Whether any seats are available" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Look at the graphic. Which special does the woman order?",
+          "options": [
+            { "text": "Special 1" },
+            { "text": "Special 2" },
+            { "text": "Special 3" },
+            { "text": "Special 4" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will the woman most likely do next?",
+          "options": [
+            { "text": "Move her car" },
+            { "text": "Go to a patio" },
+            { "text": "Make a reservation" },
+            { "text": "Meet some friends" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test_05-68-70.mp3",
+      "image": "images/T5_6870.png",
+      "transcript": "W-Am: I'm excited about our hike today here at Marina Park. And I'm so glad we got to the park early before it gets crowded. Which trail should we hike?\nM-Au: Let's take a look at the map. We're at the visitor center, and there's a shuttle that stops at different trailheads.\nW-Am: Right. It looks like the Creek Trail and the Pond Trail are fairly short. I'd like to do a more challenging hike.\nM-Au: OK. How about the Waterfall Trail?\nW-Am: That sounds good. And look—there's a video about the park. We can watch while we wait.",
+      "questions": [
+        {
+          "text": "What is the woman happy about?",
+          "options": [
+            { "text": "She happened to meet some friends." },
+            { "text": "The weather is perfect for an activity." },
+            { "text": "The park was closer than expected." },
+            { "text": "There are few people in the park." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. How far will the speakers hike?",
+          "options": [
+            { "text": "7 kilometers" },
+            { "text": "5 kilometers" },
+            { "text": "2 kilometers" },
+            { "text": "1 kilometer" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What can the speakers do while waiting for the shuttle?",
+          "options": [
+            { "text": "Buy some snacks" },
+            { "text": "Watch a video" },
+            { "text": "Visit a gift shop" },
+            { "text": "Rent some equipment" }
+          ],
+          "correct": "B"
+        }
+      ]
+    }
+  ]
+}

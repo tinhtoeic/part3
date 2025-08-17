@@ -1,0 +1,490 @@
+{
+  "title": "Bài Test 2",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/test2-segment32-34.mp3",
+      "transcript": "Man: Good morning, captain. We'll be docking at the port in Kolkata this evening, right?\nWoman: Actually, we had to change course overnight to avoid a storm, so we're running behind schedule. But we should arrive early tomorrow.\nMan: Well, that's not too bad.\nWoman: Oh, Hector has the day off today, so I'll need you to do the morning rounds—starting with checking the machinery in the engine room.\nMan: Of course—I'll head there now.",
+      "questions": [
+        {
+          "text": "Where does the conversation most likely take place?",
+          "options": [
+            { "text": "On a train" },
+            { "text": "On a boat" },
+            { "text": "At a factory" },
+            { "text": "At an airport" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What caused a delay?",
+          "options": [
+            { "text": "An electrical failure occurred." },
+            { "text": "A worker was unavailable." },
+            { "text": "Some information was incorrect." },
+            { "text": "The weather was bad." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the man do next?",
+          "options": [
+            { "text": "Confirm a schedule" },
+            { "text": "Speak to a coworker" },
+            { "text": "Check some machinery" },
+            { "text": "Clean a storage room" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+
+    {
+      "range": "35-37",
+      "audio": "audio/test2-segment35-37.mp3",
+      "transcript": "Man: Hi. I'm here to schedule some personal training sessions.\nWoman: OK. What are your fitness goals?\nMan: I'd like to lift weights and build strength.\nWoman: I can work with you on that. Are you currently a member here?\nMan: No, I'll also need to sign up for a membership. I saw online that you're running a special for new members—fifty percent off the first month's membership. Can I sign up for that?\nWoman: Absolutely. But before I get you signed up, let me show you around our facility.",
+      "questions": [
+        {
+          "text": "Where does the woman most likely work?",
+          "options": [
+            { "text": "At a sports stadium" },
+            { "text": "At a fitness center" },
+            { "text": "At a doctor's office" },
+            { "text": "At a library" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man ask about?",
+          "options": [
+            { "text": "A discount" },
+            { "text": "A form" },
+            { "text": "A business location" },
+            { "text": "A parking policy" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the woman do next?",
+          "options": [
+            { "text": "Post a sign" },
+            { "text": "Confirm an account number" },
+            { "text": "Provide a tour" },
+            { "text": "Look at a schedule" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/test2-segment38-40.mp3",
+      "transcript": "Woman: As you can see, this Renaissance landscape painting we acquired is in bad condition. We can't display it yet.\nMan: Hmm, yes. This painting will need significant restoration work.\nWoman: I'll begin by investigating the artist's color palette and style to see how we should repair the damaged areas.\nMan: You know, this would be a stunning piece to unveil at our anniversary dinner in June. And, since it's a big project to finish by then, we should get started right away.",
+      "questions": [
+        {
+          "text": "Who most likely are the speakers?",
+          "options": [
+            { "text": "Art restorers" },
+            { "text": "Event planners" },
+            { "text": "Photographers" },
+            { "text": "Interior designers" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman say she will do?",
+          "options": [
+            { "text": "Hire an intern" },
+            { "text": "Review a contract" },
+            { "text": "Take some measurements" },
+            { "text": "Investigate a problem" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why does the man suggest beginning a project quickly?",
+          "options": [
+            { "text": "Payment has already been made." },
+            { "text": "Staff will be on vacation." },
+            { "text": "An important event is approaching." },
+            { "text": "A client is in town for a limited time." }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/test2-segment41-43.mp3",
+      "transcript": "Woman: Hi, Ozan. Do you have time to review some slides I'm presenting at a meeting on Thursday?\nMan: Oh. Is that the meeting with Smith Incorporated?\nWoman: Yes. I'm presenting them with our updated marketing plan for their chain of bookstores.\nMan: You know, Smith Incorporated prefers informal meetings. I think just a handout highlighting how our marketing plan will positively impact their book sales would be enough.\nWoman: Really? Thilo, you've worked with this client before. What do you think?\nMan: Ozan is right. I think they'd prefer a meeting that was more of a conversation than a presentation.",
+      "questions": [
+        {
+          "text": "What is the woman preparing?",
+          "options": [
+            { "text": "A slide presentation" },
+            { "text": "A travel itinerary" },
+            { "text": "A guest list" },
+            { "text": "A sales contract" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What kind of business is Smith Incorporated?",
+          "options": [
+            { "text": "A law firm" },
+            { "text": "A construction company" },
+            { "text": "A pharmaceutical manufacturer" },
+            { "text": "A bookstore chain" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What do the men agree about?",
+          "options": [
+            { "text": "A subscription should be canceled." },
+            { "text": "An advertising campaign should be delayed." },
+            { "text": "A training session should be mandatory." },
+            { "text": "A meeting should be casual." }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/test2-segment44-46.mp3",
+      "transcript": "Woman: I heard that the results of your experiment were better than you expected. Congratulations!\nMan: Thanks! I thought we'd have to run that reaction ten times before we got a positive result. But we got it on the third try.\nWoman: You'll have to write up your results and submit them to the research director. That's Esra, right?\nMan: Oh, Esra's leaving the company next week.\nWoman: Oh, I didn't know that. I wonder if you'll be promoted to fill her position.\nMan: I don't think so. I've never managed an entire research group. I hope to get some experience doing that next quarter.",
+      "questions": [
+        {
+          "text": "Why does the woman congratulate the man?",
+          "options": [
+            { "text": "He finished a road race." },
+            { "text": "He won a publishing award." },
+            { "text": "His experiment was successful." },
+            { "text": "His research funding was extended." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man imply when he says, \"Esra's leaving the company next week\"?",
+          "options": [
+            { "text": "He needs assistance planning a party for Esra." },
+            { "text": "He will not submit a report to Esra." },
+            { "text": "He will apply for a new position." },
+            { "text": "A larger office has become available." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man hope to do next quarter?",
+          "options": [
+            { "text": "Receive a research grant" },
+            { "text": "Publish a book" },
+            { "text": "Replace some furniture" },
+            { "text": "Gain management experience" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/test2-segment47-49.mp3",
+      "transcript": "Woman: Now we'll move on to a special segment of our news program where we highlight new local businesses for our viewers. Today I'm talking with Dhruv Bajaj—a personal trainer and gym owner. Thanks for coming into the studio today, Dhruv!\nMan: Thanks for having me! I'm excited to tell you about the gym I just opened last month. It has state-of-the-art equipment, and my trainers can work with clients at any stage in their fitness journey.\nWoman: Sounds great. How did you get started in this line of work?\nMan: Well, I was an athlete in school, and when I stopped competing, I wanted to continue doing something fitness-related. So I started working as a trainer.",
+      "questions": [
+        {
+          "text": "Where most likely are the speakers?",
+          "options": [
+            { "text": "At a sporting goods store" },
+            { "text": "At a television studio" },
+            { "text": "At a sports arena" },
+            { "text": "At a gym" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say he recently did?",
+          "options": [
+            { "text": "He retired from his job." },
+            { "text": "He designed a Web site." },
+            { "text": "He opened a new facility." },
+            { "text": "He competed in a sports event." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman ask the man to talk about?",
+          "options": [
+            { "text": "His career path" },
+            { "text": "His mentors" },
+            { "text": "His future goals" },
+            { "text": "His hobbies" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/test2-segment50-52.mp3",
+      "transcript": "Man: As director, I'm delighted to welcome you to the Redmond Aquatic Institute. We're happy you'll be producing content for our Web site.\nWoman: I'm looking forward to writing about Redmond's initiatives in marine biology.\nMan: Yes, the more articles the public can read about threats to aquatic ecosystems, the better. Public awareness will help us get funding to meet our aim of preserving these ecosystems. This is Roberto. He's working on our mangrove research project, which is the first one you'll cover.\nMan: It's an interesting project. And what's exciting is that we've started using drones to photograph the area with the mangroves. So we have some great images you could use.",
+      "questions": [
+        {
+          "text": "What has the woman been hired to do?",
+          "options": [
+            { "text": "Write articles" },
+            { "text": "Update some software" },
+            { "text": "Organize a fund-raiser" },
+            { "text": "Manage office staff" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "According to the director, what is the organization's goal?",
+          "options": [
+            { "text": "To hire professionals in the field" },
+            { "text": "To create educational programs" },
+            { "text": "To collect data from other scientific institutes" },
+            { "text": "To protect aquatic environments" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does Roberto say is exciting?",
+          "options": [
+            { "text": "The use of some equipment" },
+            { "text": "The results of a survey" },
+            { "text": "The public response to a project" },
+            { "text": "A recent donation to the institute" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/test2-segment53-55.mp3",
+      "transcript": "Woman: Matthew, you're not planning to cancel Wednesday's budget meeting, are you?\nMan: I haven't sent out the cancellation yet, but our research partners in China are off this week for a national holiday, so there's no point in meeting. Why?\nWoman: Well, I've been looking at the draft budget, and we didn't allocate funds for a project leader.\nMan: Uh-oh. I wonder how that happened. You're right. We need to discuss how to fix that.\nWoman: You know, we allocated money for a trip to Singapore to present our preliminary findings. We don't really need to do that.",
+      "questions": [
+        {
+          "text": "What does the man say about some contacts in China?",
+          "options": [
+            { "text": "They submitted some preliminary results." },
+            { "text": "They requested help with a presentation." },
+            { "text": "They are celebrating a holiday." },
+            { "text": "They are coming to visit soon." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman imply when she says, \"we didn't allocate funds for a project leader\"?",
+          "options": [
+            { "text": "She thinks a project deadline should be extended." },
+            { "text": "She is surprised by a suggestion." },
+            { "text": "A scheduled meeting should take place." },
+            { "text": "A project leader will not be hired." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman say about some travel expenses?",
+          "options": [
+            { "text": "They are unnecessary." },
+            { "text": "They have been refunded." },
+            { "text": "They require receipts." },
+            { "text": "They were charged to the company credit card." }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/test2-segment56-58.mp3",
+      "transcript": "Man: Hello, you've reached tech support.\nWoman: I'm calling from Rubin Restaurant Equipment. I recently purchased your software to keep track of my warehouse inventory, and I have a question about setting alerts.\nMan: Sure. How can I help?\nWoman: Well, we've been getting an alert whenever the inventory for our deep fryers drops below ten. But we usually don't stock many of those because restaurants don't often need to replace them. So, can I lower the alert level for just those items?\nMan: Yes. In the system, if you click on that product, you'll see a link that says, \"Set Custom Alert.\" And you can set it to any number from there.",
+      "questions": [
+        {
+          "text": "Where is the woman calling from?",
+          "options": [
+            { "text": "A clothing store" },
+            { "text": "A furniture store" },
+            { "text": "A restaurant supply company" },
+            { "text": "A graphic design firm" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What is some software being used for?",
+          "options": [
+            { "text": "Inventory management" },
+            { "text": "Employee performance reviews" },
+            { "text": "Sales forecasting" },
+            { "text": "Web site design" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man help the woman do?",
+          "options": [
+            { "text": "Return a purchase" },
+            { "text": "Customize a setting" },
+            { "text": "Repair an engine" },
+            { "text": "Inspect a shipment" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/test2-segment59-61.mp3",
+      "transcript": "Man: I just spoke to the garden director. He wants us to install an irrigation system in the rose garden as well as the magnolia grove. He wants to be sure the flowers get plenty of water during the hot summer months.\nWoman: I see it. Thanks for your help.\nWoman: OK, let's walk over there now and take some measurements. Then we can figure out what materials we'll need.\nMan: Sure. We have some extra parts left over from when we worked on the cherry trees. I'll check what we have left after we finish measuring the rose garden.",
+      "questions": [
+        {
+          "text": "Where are the speakers most likely working?",
+          "options": [
+            { "text": "At a flower shop" },
+            { "text": "At a botanical garden" },
+            { "text": "At a fruit orchard" },
+            { "text": "At a hardware store" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What have the speakers been asked to do?",
+          "options": [
+            { "text": "Arrange some flowers" },
+            { "text": "Deliver some tools" },
+            { "text": "Install a watering system" },
+            { "text": "Repair a lawn mower" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man offer to do?",
+          "options": [
+            { "text": "Look for some materials" },
+            { "text": "Train an assistant" },
+            { "text": "Transplant some trees" },
+            { "text": "Work extra hours" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/test2-segment62-64.mp3",
+      "image": "images/T2_6264.png",
+      "transcript": "Man: Good morning, Ms. Aljohani. Sorry I'm a little late. Traffic was terrible.\nWoman: That's OK, but, our rental office will be very busy this morning. There's a big education convention in town starting today, and a lot of attendees from out of town have reserved cars to get to the conference center.\nMan: Right. What do you want me to do first?\nWoman: I'd like you to start by checking the batteries in our electric cars. We want to be sure they're all fully charged.",
+      "questions": [
+        {
+          "text": "Why does the man apologize?",
+          "options": [
+            { "text": "He lost a key." },
+            { "text": "He arrived late." },
+            { "text": "He turned off some equipment." },
+            { "text": "He forgot an instruction manual." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "According to the woman, why will the speakers be very busy today?",
+          "options": [
+            { "text": "The agency is offering a discount." },
+            { "text": "A new rental office is opening." },
+            { "text": "There is a conference in town." },
+            { "text": "A sporting event will take place." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Where will the man go first?",
+          "options": [
+            { "text": "Area 1" },
+            { "text": "Area 2" },
+            { "text": "Area 3" },
+            { "text": "Area 4" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/test2-segment65-67.mp3",
+      "image": "images/T2_6567.png",
+      "transcript": "Man: I've been on vacation, so I missed our department's meeting. Can you give me an update?\nWoman: Well, all our public programs and community events are on schedule.\nMan: Great! How about the Jannis Park project? We're still planning on planting trees best suited for residential areas, right?\nWoman: That's right. I'm working on the public education part now. There'll be a children's poster competition next month, which the city mayor will judge.\nMan: Interesting. Is there a prize?\nWoman: The winner will get a ribbon. But all participants will get a seedling to plant at home. We'll be giving away the tallest of these four varieties, since it was the most popular in a survey of our residents.",
+      "questions": [
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a landscaping company" },
+            { "text": "At a local government office" },
+            { "text": "At a garden store" },
+            { "text": "At a lumber yard" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman say will take place next month?",
+          "options": [
+            { "text": "A seasonal promotion" },
+            { "text": "A product demonstration" },
+            { "text": "A poster contest" },
+            { "text": "A lecture series" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. What kind of seedlings will be given away?",
+          "options": [
+            { "text": "Eastern redbud" },
+            { "text": "Japanese maple" },
+            { "text": "White fringe tree" },
+            { "text": "Panicle hydrangea" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/test2-segment68-70.mp3",
+      "image": "images/T2_6870.png",
+      "transcript": "Man: Hi, I'd like a large black coffee and an egg-and-cheese croissant, please.\nWoman: Sure. That'll be eight dollars. Are you a Shelby's preferred customer?\nMan: Uh, no I'm not. But I do have an EZ-Cash card.\nWoman: Great. Let me ring that up for you.\nMan: By the way, I'd like to order breakfast for my team tomorrow morning. Can I place that order ahead of time?\nWoman: Sure. Would you like to do that now?\nMan: No, I'll call you later today when I know what everyone wants. Thanks for the information.",
+      "questions": [
+        {
+          "text": "Where does the conversation most likely take place?",
+          "options": [
+            { "text": "At a café" },
+            { "text": "At an electronics shop" },
+            { "text": "At a stationery store" },
+            { "text": "At a clothing store" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. How much will the man save on his purchase?",
+          "options": [
+            { "text": "5%" },
+            { "text": "3%" },
+            { "text": "7%" },
+            { "text": "2%" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man say he will do later today?",
+          "options": [
+            { "text": "Call a business" },
+            { "text": "Return some merchandise" },
+            { "text": "Fill out an online survey" },
+            { "text": "Hang up some posters" }
+          ],
+          "correct": "A"
+        }
+      ]
+    }
+  ]
+}

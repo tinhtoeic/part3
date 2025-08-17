@@ -1,0 +1,489 @@
+{
+  "title": "Bài Test 3",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test03_32-34.mp3",
+      "transcript": "M-Cn: The company's making a big change this year by moving offices. It's exciting that the new space will be much bigger.\nW-Am: Yes. Do you know what the company's planning to do with our meeting tables and chairs?\nM-Cn: Well, the new location already has furniture, so we don't need them.\nW-Am: Why don't we donate them? The Jebreen Foundation is a local organization that picks up old furniture for donation.\nM-Cn: That's a good idea. Let's talk to our directors to see what they think.",
+      "questions": [
+        {
+          "text": "What change is a company making?",
+          "options": [
+            { "text": "It is lowering some prices." },
+            { "text": "It is hiring more staffers." },
+            { "text": "It is moving to a new location." },
+            { "text": "It is expanding a product line." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What suggestion does the woman make?",
+          "options": [
+            { "text": "Updating a handbook" },
+            { "text": "Donating some furniture" },
+            { "text": "Creating a schedule" },
+            { "text": "Downloading a software program" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the speakers most likely do next?",
+          "options": [
+            { "text": "Train a new employee" },
+            { "text": "Review an application" },
+            { "text": "Check a list" },
+            { "text": "Talk to some directors" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test03_35-37.mp3",
+      "transcript": "M-Au: Welcome! I'm excited to show you both around the Southeast Medical Trade Show.\nW-Am: Thanks for allowing us to cover the event for our newspaper. We really wanted to interview you as the organizer.\nW-Br: Yes. How many people are you expecting to attend this trade show?\nM-Au: I'm pleased to report that registration has increased this year. We have over 2,000 participants.\nW-Br: That's impressive.\nM-Au: It's our best turnout yet.\nW-Am: Actually, before we go into the main room, can we get a photo of you in front of the poster for the show? The one on that wall?\nM-Au: Certainly!",
+      "questions": [
+        {
+          "text": "Who most likely are the women?",
+          "options": [
+            { "text": "Company executives" },
+            { "text": "Journalists" },
+            { "text": "Health-care professionals" },
+            { "text": "Safety inspectors" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say he is pleased about?",
+          "options": [
+            { "text": "The number of event participants" },
+            { "text": "The amount of money raised" },
+            { "text": "The quality of vendors" },
+            { "text": "The variety of presentations" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the women do next?",
+          "options": [
+            { "text": "Watch a demonstration" },
+            { "text": "Get some refreshments" },
+            { "text": "Register for an event" },
+            { "text": "Take a photograph" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test03_38-40.mp3",
+      "transcript": "W-Am: Murad, I need your help. Can you spare 30 minutes?\nM-Cn: I have some time after lunch. How can I help?\nW-Am: As you know, I've been redesigning Ace Bancorp's Web site to add new online banking functions.\nM-Cn: This is the client that wanted streamlined menus on their home page too, right?\nW-Am: Yes. I wonder whether you could test out the redeveloped site for me.\nM-Cn: I can do that. Why don't you send me a list of the specific updates you made? I'll make sure I check those.",
+      "questions": [
+        {
+          "text": "What most likely is the woman's job?",
+          "options": [
+            { "text": "Professional chef" },
+            { "text": "Bank executive" },
+            { "text": "Administrative assistant" },
+            { "text": "Web designer" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the man most likely do?",
+          "options": [
+            { "text": "Buy some materials from the woman" },
+            { "text": "Check the woman's work" },
+            { "text": "List investment options" },
+            { "text": "Update some client information" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the woman most likely send to the man?",
+          "options": [
+            { "text": "A cost estimate" },
+            { "text": "A revised schedule" },
+            { "text": "A building plan" },
+            { "text": "A list of changes" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test03_41-43.mp3",
+      "transcript": "M-Cn: Excuse me. I'm trying to catch a train from this platform, but I've been waiting, and no train has arrived.\nW-Br: Oh, yes. Unfortunately, some tracks are being repaired, so no trains are departing from this platform.\nM-Cn: I see. I had no idea this was happening. And I'm upset that now I'm late for an appointment.\nW-Br: Well, they're providing free bus service to the next few stations. You can catch a shuttle bus from the south side of the station.",
+      "questions": [
+        {
+          "text": "Why is a train platform closed?",
+          "options": [
+            { "text": "Safety inspections are being conducted." },
+            { "text": "New escalators are being installed." },
+            { "text": "Tracks are being repaired." },
+            { "text": "Waiting areas are being remodeled." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he is upset about?",
+          "options": [
+            { "text": "Misunderstanding some instructions" },
+            { "text": "Being late for an appointment" },
+            { "text": "Losing a travel pass" },
+            { "text": "Boarding the wrong train" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the man most likely do next?",
+          "options": [
+            { "text": "Purchase a snack" },
+            { "text": "Take a shuttle bus" },
+            { "text": "File a complaint" },
+            { "text": "Download a map" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test03_44-46.mp3",
+      "transcript": "M-Cn: Thanks for taking my call, Ms. Hazarika.\nW-Br: I understand from your e-mail that you're looking for investors in your business.\nM-Cn: Yes. Storing bikes in small apartments is tough. That's why I've developed this space-saving bicycle rack.\nW-Br: I've seen other indoor bike racks—what's unique about yours?\nM-Cn: Most indoor racks are one size. But not all bikes are the same. My product can be adjusted to suit different types of bicycles.\nW-Br: That's interesting. Send me your business model. I need to determine if you have a reasonable plan for expanding production and increasing sales before I make any decisions.",
+      "questions": [
+        {
+          "text": "Why does the man call the woman?",
+          "options": [
+            { "text": "To provide an update on his project" },
+            { "text": "To get approval on some design changes" },
+            { "text": "To receive the woman's feedback on a prototype" },
+            { "text": "To persuade the woman to invest in his business" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "According to the man, what is unique about a product?",
+          "options": [
+            { "text": "It is inexpensive." },
+            { "text": "It is easy to assemble." },
+            { "text": "It is adjustable." },
+            { "text": "It is lightweight." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why does the woman request some documents?",
+          "options": [
+            { "text": "To open a customer account" },
+            { "text": "To issue a certificate" },
+            { "text": "To make some copies" },
+            { "text": "To evaluate a proposal" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test03_47-49.mp3",
+      "transcript": "W-Am: Alberto, it's time to leave the studio and head over to the central bank for our interview with the director.\nM-Cn: Yes, I have all the cameras we'll need today.\nW-Am: Great. And make sure you have the special low-light lenses. I'm concerned about the poor lighting at the bank. It's pretty dark in there, and that can ruin our key interview shots.\nM-Cn: Oh, yes. I have those. And by the way, our new intern Marcel Lambert is interested in joining us.\nW-Am: That's a good idea. It'll be a good experience for him.",
+      "questions": [
+        {
+          "text": "What are the speakers preparing for?",
+          "options": [
+            { "text": "A construction-site visit" },
+            { "text": "A safety inspection" },
+            { "text": "An interview" },
+            { "text": "A film festival" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What is the woman concerned about?",
+          "options": [
+            { "text": "A lighting issue" },
+            { "text": "A script mistake" },
+            { "text": "A material shortage" },
+            { "text": "A revenue decrease" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Who is Marcel Lambert?",
+          "options": [
+            { "text": "A company accountant" },
+            { "text": "A possible client" },
+            { "text": "A supervisor" },
+            { "text": "An intern" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test03_50-52.mp3",
+      "transcript": "W-Am: Waseem, I know you've been very busy this morning, but did you have time to take care of the photocopies I asked for?\nM-Au: Oh, yes, those are all ready.\nW-Am: Excellent! Thanks. By the way, how are the preparations coming along for Sabine Hoffman's retirement party?\nM-Au: Great. I've booked a room and invited everyone on our team to the event. I'll call the caterer next.\nW-Am: You know, I'm sure she would love to celebrate with her former colleagues from other teams as well, if it's not too much trouble to invite them.\nM-Au: Sure. I booked conference room B, but I’ll go ahead and change that.",
+      "questions": [
+        {
+          "text": "What does the woman thank the man for?",
+          "options": [
+            { "text": "Distributing some fliers" },
+            { "text": "Completing some calculations" },
+            { "text": "Placing a catering order" },
+            { "text": "Preparing some paper copies" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why is a gathering being planned?",
+          "options": [
+            { "text": "A colleague was promoted." },
+            { "text": "The company won an award." },
+            { "text": "A colleague will be retiring." },
+            { "text": "The company will be training employees." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man imply when he says, \"I booked conference room B\"?",
+          "options": [
+            { "text": "A room is too small." },
+            { "text": "An invitation is incorrect." },
+            { "text": "No other conference rooms were available." },
+            { "text": "Another administrative assistant was too busy." }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test03_53-55.mp3",
+      "transcript": "M-Cn: Hi. I'm Kota Ogawa from Langston Limited. I have an appointment with Ms. Ishikawa to view your hotel facilities for my company's upcoming retreat.\nW-Am: I know that she's been expecting you, and she just wrapped up an urgent phone call. She's on her way now.\nW-Br: Hi. You must be Mr. Ogawa. I'm Hikaru Ishikawa. Why don't we see our largest conference room first?\nM-Cn: Great. And I'd also like to look at the guest rooms. All the rooms have a high-speed Internet connection, right?\nW-Br: Yes, and we have a fully equipped recreation area as well.",
+      "questions": [
+        {
+          "text": "What type of event is the man planning?",
+          "options": [
+            { "text": "A retirement banquet" },
+            { "text": "A company retreat" },
+            { "text": "A press conference" },
+            { "text": "A fund-raiser" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why was Ms. Ishikawa delayed?",
+          "options": [
+            { "text": "She was stuck in traffic." },
+            { "text": "She was at lunch." },
+            { "text": "She was setting up a room." },
+            { "text": "She was on the phone." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man inquire about?",
+          "options": [
+            { "text": "An airport shuttle" },
+            { "text": "Late checkout" },
+            { "text": "A fitness center" },
+            { "text": "Internet capabilities" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test03_56-58.mp3",
+      "transcript": "W-Br: Look at these results! Sales of pineapples have gone up a lot this month at our store.\nM-Au: It must be the pineapple-peeling machine we installed in the fruit aisle. Customers like watching it peel and slice their pineapple for them.\nW-Br: It is a unique experience. I think we should install one in our other two store branches.\nM-Au: I'm not sure about that. I think the novelty will wear off in a few weeks. Let's wait to see if sales numbers stay high before we invest in any more.",
+      "questions": [
+        {
+          "text": "Where does the conversation most likely take place?",
+          "options": [
+            { "text": "At a restaurant" },
+            { "text": "At a shipping dock" },
+            { "text": "At a farm" },
+            { "text": "At a supermarket" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man say is popular?",
+          "options": [
+            { "text": "A colorful package design" },
+            { "text": "A self-service machine" },
+            { "text": "A same-day delivery service" },
+            { "text": "A television advertisement" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man suggest doing?",
+          "options": [
+            { "text": "Waiting for some data" },
+            { "text": "Issuing a refund" },
+            { "text": "Hiring more staff" },
+            { "text": "Rearranging some merchandise" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test03_59-61.mp3",
+      "transcript": "M-Cn: Ingrid, we've had three patients this week who had to cancel their dental appointments at the last minute.\nW-Am: Yes, that's a problem. Other patients might have taken those available appointments if we'd been able to contact them in time.\nM-Cn: You know, I have an idea. I recently scheduled a doctor's visit online, and there was an option to receive a text-message notification if an earlier slot became available. You just have to check a box. What do you think about something like that?\nW-Am: That would be helpful. I have some time this afternoon. I'll look into software packages that include that feature.",
+      "questions": [
+        {
+          "text": "What are the speakers discussing?",
+          "options": [
+            { "text": "Relocating their office" },
+            { "text": "Attracting new patients" },
+            { "text": "Scheduling appointments" },
+            { "text": "Finding qualified staff" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why does the man say, \"You just have to check a box\"?",
+          "options": [
+            { "text": "To request some performance feedback" },
+            { "text": "To express concern about a procedure" },
+            { "text": "To correct a misunderstanding" },
+            { "text": "To support a suggestion" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman offer to do this afternoon?",
+          "options": [
+            { "text": "Investigate options" },
+            { "text": "Revise a budget" },
+            { "text": "Contact a patient" },
+            { "text": "Update a Web site" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test03_62-64.mp3",
+      "image": "images/T3_6264.png",
+      "transcript": "M-Cn: Hi, Raquel. Have you had a chance to look for something I could buy the employees for the New Year? I want to be sure I thank everyone for their hard work.\nW-Am: Well, a good quality travel mug would be appreciated.\nM-Cn: Interesting. Which one would you recommend?\nW-Am: Take a look at this brochure. This company has a variety of designs—sea animals, sky scenes. I like the medium mug with the Desert Roaming design.\nM-Cn: That is nice. I'll sign off on that order request once you fill out the paperwork.",
+      "questions": [
+        {
+          "text": "Who will the man give some gifts to?",
+          "options": [
+            { "text": "Conference participants" },
+            { "text": "Employees" },
+            { "text": "Contest winners" },
+            { "text": "Visitors" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Look at the graphic. How much is the mug that the woman likes?",
+          "options": [
+            { "text": "$15" },
+            { "text": "$20" },
+            { "text": "$23" },
+            { "text": "$25" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Submit a registration form" },
+            { "text": "Adjust a work schedule" },
+            { "text": "Approve an order" },
+            { "text": "Ask for a bulk-pricing rate" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test03_65-67.mp3",
+      "image": "images/T3_6567.png",
+      "transcript": "M-Au: Here's the map that you requested for next week's shoot, for the driving scene.\nW-Br: Great—let's see. The actors will be driving north on Maple Street. Hmm...\nM-Au: Is something wrong?\nW-Br: We may need to alter the route so it'll be less difficult for our camera operators to follow the action.\nM-Au: OK. What are you thinking?\nW-Br: Instead of turning left on Elm Lane, let's have them turn right and park in front of the hair salon.\nM-Au: OK. I'll arrange for that road to be closed while we're working and alert the business owners.",
+      "questions": [
+        {
+          "text": "What industry do the speakers most likely work in?",
+          "options": [
+            { "text": "Tourism" },
+            { "text": "Film" },
+            { "text": "Engineering" },
+            { "text": "Transportation" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why does the woman want to make a change?",
+          "options": [
+            { "text": "Some equipment is not available." },
+            { "text": "A new business is opening." },
+            { "text": "A process will be easier." },
+            { "text": "Costs will be lower." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Which road should be closed?",
+          "options": [
+            { "text": "Bangalore Avenue" },
+            { "text": "Dublin Avenue" },
+            { "text": "Polly Street" },
+            { "text": "Elm Lane" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test03_68-70.mp3",
+      "image": "images/T3_6870.png",
+      "transcript": "W-Br: Hi, Pablo. I wanted to talk to you about the video game we designed—the one we're launching soon.\nM-Cn: Sure. Did something come up?\nW-Br: Well, I think the jungle level looks great. But in the underwater level, there's a problem with the part where the characters discover the lost city in the ocean. As I was going over the layout, I found a glitch in the game play.\nM-Cn: Oh, OK. We still have time to fix it.\nW-Br: Yes, but we should work on it as soon as possible. I could put some extra time in over the weekend. How about you?\nM-Cn: Probably—just let me check my calendar.",
+      "questions": [
+        {
+          "text": "What are the speakers preparing for?",
+          "options": [
+            { "text": "A video-game convention" },
+            { "text": "An in-store demonstration" },
+            { "text": "A product launch" },
+            { "text": "A focus-group session" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Look at the graphic. Which level is the woman concerned about?",
+          "options": [
+            { "text": "Level 1" },
+            { "text": "Level 2" },
+            { "text": "Level 3" },
+            { "text": "Level 4" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman suggest doing?",
+          "options": [
+            { "text": "Contacting a colleague" },
+            { "text": "Postponing an event" },
+            { "text": "Working over the weekend" },
+            { "text": "Making travel arrangements" }
+          ],
+          "correct": "C"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "title": "Bài Test 6",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test_06-32-34.mp3",
+      "transcript": "M-Cn: The renovations we're planning for the theater are long overdue.\nW-Br: I'm glad we have time between productions so we can get the work done.\nM-Cn: I agree and even though it's great that our latest musical production has had such a successful run, we can all use the break.\nW-Br: Plus, it gives us time to focus on next month's fund-raiser.\nM-Cn: Hopefully we'll raise enough money at that event to replace the old lighting system too.",
+      "questions": [
+        {
+          "text": "What are the speakers mainly discussing?",
+          "options": [
+            { "text": "Theater renovations" },
+            { "text": "Changes to a performance schedule" },
+            { "text": "Selection of a new lighting director" },
+            { "text": "A promotional gift" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man say about a musical production?",
+          "options": [
+            { "text": "It was based on a book." },
+            { "text": "It has been successful." },
+            { "text": "It will be performed overseas." },
+            { "text": "Some casting changes were made." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What event are the speakers planning?",
+          "options": [
+            { "text": "A press conference" },
+            { "text": "A fund-raiser" },
+            { "text": "An audition" },
+            { "text": "An autograph session" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test_06-35-37.mp3",
+      "transcript": "M-Au: Fernanda, I wanted to tell you that the top candidate we chose for the customer-care position just accepted our job offer. I'll send him a contract later today.\nW-Am: Great! But now I think we need a bigger office space for our business. With the new hire, there'll be ten of us in the office.\nM-Au: I agree. Our lease expires next month, so we should look at a different space. There's a new office building on Second Street. It has solar panels, so all of its energy comes from renewable sources.\nW-Am: I like that. But I'm worried we may not be able to afford the lease.\nM-Au: We'll see. I'll contact the rental agency today.",
+      "questions": [
+        {
+          "text": "What did the speakers recently do?",
+          "options": [
+            { "text": "They launched a new product." },
+            { "text": "They chose a job candidate." },
+            { "text": "They moved to a different city." },
+            { "text": "They renovated a space." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What do the speakers like about a building?",
+          "options": [
+            { "text": "It provides 24-hour access." },
+            { "text": "It has an outdoor space." },
+            { "text": "It is near public transportation." },
+            { "text": "It uses renewable energy." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What is the woman worried about?",
+          "options": [
+            { "text": "A new competitor" },
+            { "text": "A longer commute" },
+            { "text": "A high price" },
+            { "text": "An upcoming deadline" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test_06-38-40.mp3",
+      "transcript": "M-Au: How can I help you?\nW-Br: Hi, I'd like to order a cake for my son's birthday next week. He really likes dinosaurs.\nM-Au: I have several different dinosaur-shaped pans for you to choose from.\nW-Br: Actually, I was hoping you could make a standing cake instead of a flat one.\nM-Au: Oh, I see. I'm sorry. I do have someone on staff who can make those, but she's all booked up for the next few weeks. Try Carmen's Creations on Pine Street.",
+      "questions": [
+        {
+          "text": "What event is the woman planning?",
+          "options": [
+            { "text": "A retirement party" },
+            { "text": "A birthday party" },
+            { "text": "A science fair" },
+            { "text": "A school festival" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Who most likely is the man?",
+          "options": [
+            { "text": "A baker" },
+            { "text": "A musician" },
+            { "text": "A gardener" },
+            { "text": "A teacher" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Why does the man apologize?",
+          "options": [
+            { "text": "Some tools cannot be found." },
+            { "text": "Some invitations were sent late." },
+            { "text": "A store is closed for a holiday." },
+            { "text": "A request cannot be fulfilled." }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test_06-41-43.mp3",
+      "transcript": "W-Am: Hello, you've reached Quick Phone Repair Service.\nM-Cn: Hi, I went online to schedule a repair for my mobile phone, but all appointments in your store were booked for today. Have you had any cancellations?\nW-Am: No, unfortunately not. What's the problem with your phone?\nM-Cn: The phone only lasts about an hour before it has to be recharged.\nW-Am: It sounds like you need a new battery. If you come to the store now, we can try to fit you in as a walk-in appointment. You may have to wait around for a bit.\nM-Cn: I don't mind waiting.",
+      "questions": [
+        {
+          "text": "What did the man try to do online?",
+          "options": [
+            { "text": "Purchase a new phone" },
+            { "text": "Make an appointment" },
+            { "text": "Order a part" },
+            { "text": "Cancel a contract" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say is wrong with his mobile phone?",
+          "options": [
+            { "text": "It has a short battery life." },
+            { "text": "The screen is damaged." },
+            { "text": "A cable is missing." },
+            { "text": "It has limited storage space." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the man most likely do next?",
+          "options": [
+            { "text": "Speak with a manager" },
+            { "text": "Call technical support" },
+            { "text": "Visit a store" },
+            { "text": "Restart a device" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test_06-44-46.mp3",
+      "transcript": "M-Au: Asako, how far along are you on that news report about the bank merger? If you want it to be included in tomorrow morning's newspaper, it has to be on my desk by nine P.M.\nW-Am: Well, I'm still doing research for this article. I'm having trouble getting all the facts from the people involved. They haven't returned my phone calls.\nM-Au: Well, we can't print the story without confirming the details. But if you can have it finished by Wednesday night, I can put it in Thursday's paper.",
+      "questions": [
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a bank" },
+            { "text": "At a research laboratory" },
+            { "text": "At a newspaper company" },
+            { "text": "At a legal firm" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why has the woman been unable to finish a task?",
+          "options": [
+            { "text": "She needs a manager's signature." },
+            { "text": "She cannot access her files." },
+            { "text": "She cannot get the necessary information." },
+            { "text": "Some data are incorrect." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What solution does the man propose?",
+          "options": [
+            { "text": "Changing a deadline" },
+            { "text": "Scheduling a meeting" },
+            { "text": "Asking a colleague for help" },
+            { "text": "Reviewing some documents" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test_06-47-49.mp3",
+      "transcript": "M-Cn: We'll have to remove the soil from the garden bed and lay down drainpipes that'll take the water out through holes in the retaining wall.\nW-Am: Sounds like a lot of work, but it'll be worth it to be able to grow the garden that I want to.\nM-Cn: Do you think you'd like bricks or stones for the retaining wall? Many homeowners prefer brick because it creates a nice, uniform look. But stones will last longer. They are more expensive, though.\nW-Am: I don't want to have to make repairs.\nM-Cn: You have several different kinds of stones to choose from. I have some pictures of projects I've completed in the past you can look at.",
+      "questions": [
+        {
+          "text": "What kind of work does the man do?",
+          "options": [
+            { "text": "Appliance repair" },
+            { "text": "Painting" },
+            { "text": "Landscaping" },
+            { "text": "Roofing" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman imply when she says, \"I don't want to have to make repairs\"?",
+          "options": [
+            { "text": "She is not qualified for a task." },
+            { "text": "She prefers durable materials." },
+            { "text": "She will buy a new appliance." },
+            { "text": "She is not happy with a cost estimate." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the man show to the woman?",
+          "options": [
+            { "text": "A list of prices" },
+            { "text": "A license" },
+            { "text": "Some references" },
+            { "text": "Some photographs" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test_06-50-52.mp3",
+      "transcript": "W-Br: Good morning. You've reached Accounts Payable.\nM-Cn: Hi. I'm calling from the editorial department. One of our freelance writers has not received payment yet, so I'm calling to inquire about it. Her contract number is 9356.\nW-Br: OK, let me check. Hmm. It looks like she should have been paid last week. But Adem handles those requests, and he was on vacation. He's just catching up today.\nM-Cn: Do you have an estimate of how long it will take to process the request?\nW-Br: I'm not sure, but I can speak to Adem.",
+      "questions": [
+        {
+          "text": "Why is the man calling?",
+          "options": [
+            { "text": "To track a shipment" },
+            { "text": "To ask about a payment" },
+            { "text": "To close an account" },
+            { "text": "To request computer help" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "According to the woman, what caused a delay?",
+          "options": [
+            { "text": "An employee was out of the office." },
+            { "text": "A software program was updated." },
+            { "text": "A document was mislabeled." },
+            { "text": "A new policy was implemented." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What information will the woman most likely provide later?",
+          "options": [
+            { "text": "A cost breakdown" },
+            { "text": "An account number" },
+            { "text": "A time estimate" },
+            { "text": "A phone number" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test_06-53-55.mp3",
+      "transcript": "M-Au: I'm the general manager here at Rev It Auto Repair, and this is Mr. Singh, our service manager. We're eager to hear how your product can benefit our shop.\nW-Am: Well, my product is called Video Room. It's a library of short videos that your business can offer in the waiting room. These videos will explain common auto repairs and educate your customers on the repair process.\nM-Cn: Can we add our own customized content? I'd love to include a description of our exclusive lifetime warranty.\nM-Au: Yes. And can we also add at-home auto-care advice?",
+      "questions": [
+        {
+          "text": "Where does the conversation take place?",
+          "options": [
+            { "text": "At a game arcade" },
+            { "text": "At a grocery store" },
+            { "text": "At an auto repair shop" },
+            { "text": "At a parking garage" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What type of product does the woman mention?",
+          "options": [
+            { "text": "Some videos" },
+            { "text": "Some brochures" },
+            { "text": "A price scanner" },
+            { "text": "A mobile phone application" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What do the men want to do?",
+          "options": [
+            { "text": "Extend business hours" },
+            { "text": "Enter a local contest" },
+            { "text": "Include customized content" },
+            { "text": "Upgrade some equipment" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test_06-56-58.mp3",
+      "transcript": "M-Au: Hi, Carmen. I've just reviewed the outline you gave me for the nature documentary we're making. I think it'll be a great film, but I'm a bit concerned. I want it to be less than an hour.\nW-Br: I understand. I'll take another look at it and see where I can take out some unnecessary scenes from the storyboard.\nM-Au: Great. In the meantime, I need to follow up with our camera team to make sure they have all the equipment they need to begin filming.",
+      "questions": [
+        {
+          "text": "What industry do the speakers most likely work in?",
+          "options": [
+            { "text": "Fashion photography" },
+            { "text": "Information technology" },
+            { "text": "Filmmaking" },
+            { "text": "Marketing" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man imply when he says, \"I want it to be less than an hour\"?",
+          "options": [
+            { "text": "He is very busy." },
+            { "text": "He approves an itinerary." },
+            { "text": "A route has a lot of traffic." },
+            { "text": "Some revisions are needed." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why does the man need to contact a team?",
+          "options": [
+            { "text": "To explain a permit procedure" },
+            { "text": "To confirm equipment availability" },
+            { "text": "To introduce a colleague" },
+            { "text": "To devise a safety plan" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test_06-59-61.mp3",
+      "transcript": "M-Au: Kriti and Melissa, I reviewed the results of the soil tests yesterday, and most of the sports fields we manage have healthy soil. But unfortunately, the baseball field on Smith Drive has elevated levels of potassium.\nW-Am: The grass on that field is so brown and weedy. Now we know why.\nW-Br: We'll need to order some special fertilizer to put on it. Do you think we need approval to do that?\nM-Au: Yes—since it's an unforeseen expense, it has to be approved by the acquisitions department. Melissa, do you have time to prepare a cost estimate?\nW-Br: Sure. It won't take long. I'll send it by lunchtime, and I'll cc you both on the e-mail.",
+      "questions": [
+        {
+          "text": "What did the man review yesterday?",
+          "options": [
+            { "text": "A budget" },
+            { "text": "A weather report" },
+            { "text": "Some test results" },
+            { "text": "Some hiring plans" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What do the speakers hope to do?",
+          "options": [
+            { "text": "Improve the condition of a sports field" },
+            { "text": "Expand the city's athletic programs" },
+            { "text": "Plan a fund-raising event" },
+            { "text": "Acquire more public land" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will Melissa send by e-mail?",
+          "options": [
+            { "text": "A summary of work tasks" },
+            { "text": "A letter of appreciation" },
+            { "text": "A news article" },
+            { "text": "A cost estimate" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test_06-62-64.mp3",
+      "image": "images/T6_6264.png",
+      "transcript": "W-Am: Rodrigo, you wanted to talk to me about the schedule for the bowling leagues at our alley?\nM-Cn: Yes. As you know, many of the members in the adult league have young children who participate in the junior league. And they explained to me that it would be really convenient if we moved the junior league to the same night that the adult league plays. That way they could all come together on the same night.\nW-Am: That's a great idea. We have a few available bowling lanes on that day that the junior league can use. I'll e-mail the parents of the junior bowlers and let them know the day will change starting next month.",
+
+      "questions": [
+        {
+          "text": "Where do the speakers work?",
+          "options": [
+            { "text": "At a bowling alley" },
+            { "text": "At a swimming pool" },
+            { "text": "At an ice-skating rink" },
+            { "text": "At a baseball field" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Look at the graphic. On which day will the Junior League meet starting next month?",
+          "options": [
+            { "text": "Monday" },
+            { "text": "Tuesday" },
+            { "text": "Wednesday" },
+            { "text": "Thursday" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the woman say she will do?",
+          "options": [
+            { "text": "Hang a poster" },
+            { "text": "Send an e-mail" },
+            { "text": "Deliver a package" },
+            { "text": "Process a payment" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test_06-65-67.mp3",
+      "image": "images/T6_6567.png",
+      "transcript": "M-Cn: Hi. Where can I find a schedule of library events?\nW-Br: Oh, I've got it right here. We usually have events almost every day, but we're closed this Friday. The library is being used for the district elections.\nM-Cn: I see. Are there any movies showing?\nW-Br: Yes, there's one on Thursday evening.\nM-Cn: Oh, too bad. I'm away for a client meeting on Thursday.\nW-Br: Well, if you like Sumit Mehta's books, you might be interested in his book signing.\nM-Cn: I do like his novels! Thanks, I'll come back for that.",
+
+      "questions": [
+        {
+          "text": "According to the woman, why will the library be closed on Friday?",
+          "options": [
+            { "text": "An election will be held there." },
+            { "text": "Some renovations will take place." },
+            { "text": "Bad weather is expected." },
+            { "text": "A national holiday will be observed." }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What schedule conflict does the man mention?",
+          "options": [
+            { "text": "He has a family obligation." },
+            { "text": "His car will be at a mechanic's shop." },
+            { "text": "He will be attending a performance." },
+            { "text": "He has a business meeting." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. When will the man most likely attend a library event?",
+          "options": [
+            { "text": "On Monday" },
+            { "text": "On Tuesday" },
+            { "text": "On Wednesday" },
+            { "text": "On Thursday" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test_06-68-70.mp3",
+      "image": "images/T6_6870.png",
+      "transcript": "W-Br: Good news, Tariq. We'll have enough money to make those repairs to the bridge over the fish pond that you mentioned. We've been awarded a grant to make some repairs to the park grounds.\nM-Au: That's great! That bridge needs a new coat of paint to protect it from the elements. I think I sent you a list of paint colors when I first talked to you about the project.\nW-Br: You did. Because it's such an iconic symbol of the park, and it's in so many photographs, we want it to be as close to the original color as when it was first built, even though that's the most expensive option on the list.",
+
+      "questions": [
+        {
+          "text": "What is the conversation about?",
+          "options": [
+            { "text": "Extending a fence" },
+            { "text": "Building a storage shed" },
+            { "text": "Repairing a bridge" },
+            { "text": "Updating an entrance area" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "According to the woman, how is a project being funded?",
+          "options": [
+            { "text": "With donations from visitors" },
+            { "text": "With money from a grant" },
+            { "text": "With revenue from ticket sales" },
+            { "text": "With proceeds from a charity auction" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Look at the graphic. Which color does the woman select?",
+          "options": [
+            { "text": "Garden Green" },
+            { "text": "Misty Blue" },
+            { "text": "Sunrise Peach" },
+            { "text": "Antique White" }
+          ],
+          "correct": "B"
+        }
+      ]
+    }
+  ]
+}

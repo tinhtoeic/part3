@@ -1,0 +1,489 @@
+{
+  "title": "Bài Test 7",
+  "segments": [
+    {
+      "range": "32-34",
+      "audio": "audio/Test_07-32-34.mp3",
+      "transcript": "W-Am: Hi. I'm Gabriela Alvarez of Organic Easy Meals. I'm scheduled to offer some samples of our new vegetable chips to your customers from three to five P.M.\nM-Cn: Oh yes. Hello, Ms. Alvarez. I'm Ryan Hughes, the manager. We have a table set up for you at the end of aisle eight. That's our snacks aisle.\nW-Am: Thanks. I'll start bringing in food and some equipment from my truck. But first I'd like to take a look at the table I'll be using.\nM-Cn: Sounds good. If you'd like any help bringing in your stuff, just let me know.",
+      "questions": [
+        {
+          "text": "What is the woman preparing to do?",
+          "options": [
+            { "text": "Conduct an inspection" },
+            { "text": "Film a cooking demonstration" },
+            { "text": "Offer some product samples" },
+            { "text": "Make a purchase" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Where is the conversation most likely taking place?",
+          "options": [
+            { "text": "At a restaurant" },
+            { "text": "At a factory" },
+            { "text": "At an organic farm" },
+            { "text": "At a grocery store" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What does the man offer to help with?",
+          "options": [
+            { "text": "Scheduling an interview" },
+            { "text": "Mixing some ingredients" },
+            { "text": "Carrying some supplies" },
+            { "text": "Assembling some equipment" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "35-37",
+      "audio": "audio/Test_07-35-37.mp3",
+      "transcript": "W-Br: Hello. I received a notice in the mail about a fee I need to pay because I returned some books late. My name is Ling Gao.\nM-Cn: Hmm. Yes, it says here in the system that you owe ten dollars for overdue materials. Would you like to pay that now?\nW-Br: Do you take credit cards?\nM-Cn: We usually accept either cash or credit, but our card reader has been malfunctioning. Let me see if it's working again.",
+      "questions": [
+        {
+          "text": "Who most likely is the man?",
+          "options": [
+            { "text": "A bank teller" },
+            { "text": "A librarian" },
+            { "text": "A mail carrier" },
+            { "text": "A truck driver" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman ask about?",
+          "options": [
+            { "text": "A method of payment" },
+            { "text": "A type of delivery service" },
+            { "text": "A way to fill out a form" },
+            { "text": "A schedule change" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Look up some information" },
+            { "text": "Print a document" },
+            { "text": "Check on a machine" },
+            { "text": "Update an account" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "38-40",
+      "audio": "audio/Test_07-38-40.mp3",
+      "transcript": "M-Cn: Hi, everybody. Are we ready for the sales meeting this morning?\nW-Br: Yes, I've finished putting together my presentation.\nM-Au: The meeting's in the conference room, right?\nM-Cn: No—there's been a last-minute change. The conference room is being used by the IT department all day to interview job candidates.\nW-Br: Oh no! My presentation requires the use of a television.\nM-Cn: Don't worry. We're meeting in the boardroom. There's a smart TV there.\nM-Au: Is that room large enough for our team?\nM-Cn: Yes, we won't have a problem.",
+      "questions": [
+        {
+          "text": "What does the woman say she has finished doing?",
+          "options": [
+            { "text": "Organizing a luncheon" },
+            { "text": "Preparing some materials" },
+            { "text": "Submitting a purchase order" },
+            { "text": "Reviewing some résumés" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why was a change made at the last minute?",
+          "options": [
+            { "text": "An area is too noisy." },
+            { "text": "Some participants are delayed." },
+            { "text": "A room was already taken." },
+            { "text": "Some revisions were requested." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What is the woman concerned about?",
+          "options": [
+            { "text": "The security of an Internet connection" },
+            { "text": "The amount of approved funding" },
+            { "text": "The feedback from some colleagues" },
+            { "text": "The availability of some equipment" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "41-43",
+      "audio": "audio/Test_07-41-43.mp3",
+      "transcript": "M-Cn: Did you see the road construction sign at the corner? All traffic is being directed away from our street—no one can come this way!\nW-Am: I know! How will customers visit our store to make copies and pick up photo prints?\nM-Cn: I'm afraid they'll have to park on another street. They can still access the store on foot.\nW-Am: OK. I'll update our social media page to direct our customers.",
+      "questions": [
+        {
+          "text": "What problem do the speakers discuss?",
+          "options": [
+            { "text": "A parking garage is full." },
+            { "text": "A street is closed." },
+            { "text": "Some equipment is broken." },
+            { "text": "Some items are damaged." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the man say customers will have to do?",
+          "options": [
+            { "text": "Visit an online store" },
+            { "text": "Present a receipt" },
+            { "text": "Park in a different area" },
+            { "text": "Schedule a delivery" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will the woman do next?",
+          "options": [
+            { "text": "Cancel her plans for the weekend" },
+            { "text": "Close the shop early" },
+            { "text": "Drive slowly" },
+            { "text": "Post an update on social media" }
+          ],
+          "correct": "D"
+        }
+      ]
+    },
+    {
+      "range": "44-46",
+      "audio": "audio/Test_07-44-46.mp3",
+      "transcript": "M-Au: It's your first day working here, so we'll spend the morning surveying the walking trails so you can get a sense of the area. While we're at it, we'll also collect soil samples from different areas of the park.\nW-Br: We need to test the soil samples to monitor the health of the preserve, right?\nM-Au: Yes. We don't have a laboratory, so we send them out for testing every month. And since it's a sunny day today, it's a good time to take photographs for our social media page.\nW-Br: I can do that. I brought my camera.",
+      "questions": [
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a nature preserve" },
+            { "text": "At a vegetable farm" },
+            { "text": "At a garden supply store" },
+            { "text": "At a construction site" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What will the speakers do with some samples?",
+          "options": [
+            { "text": "Display them in a window" },
+            { "text": "Send them to a laboratory" },
+            { "text": "Distribute them to customers" },
+            { "text": "Donate them to a university" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What does the woman volunteer to do?",
+          "options": [
+            { "text": "Lead a training session" },
+            { "text": "Take some photographs" },
+            { "text": "Order some supplies" },
+            { "text": "Organize a tour" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "47-49",
+      "audio": "audio/Test_07-47-49.mp3",
+      "transcript": "M-Cn: We'll have to remove the soil from the garden bed and lay down drainpipes that'll take the water out through holes in the retaining wall.\nW-Am: Sounds like a lot of work, but it'll be worth it to be able to grow the garden that I want to.\nM-Cn: Do you think you'd like bricks or stones for the retaining wall? Many homeowners prefer brick because it creates a nice, uniform look. But stones will last longer. They are more expensive, though.\nW-Am: I don't want to have to make repairs.\nM-Cn: You have several different kinds of stones to choose from. I have some pictures of projects I've completed in the past you can look at.",
+      "questions": [
+        {
+          "text": "Who are the speakers?",
+          "options": [
+            { "text": "Executive assistants" },
+            { "text": "Maintenance supervisors" },
+            { "text": "Postal workers" },
+            { "text": "Food delivery drivers" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What was announced in a flyer?",
+          "options": [
+            { "text": "Some computer software will be replaced." },
+            { "text": "A building will be sold." },
+            { "text": "A route will be added." },
+            { "text": "Some vehicles will be replaced." }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What is the man concerned about?",
+          "options": [
+            { "text": "How long a battery will last" },
+            { "text": "How expensive a purchase will be" },
+            { "text": "How accurate a weather forecast is" },
+            { "text": "How current a training program is" }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "50-52",
+      "audio": "audio/Test_07-50-52.mp3",
+      "transcript": "W-Am: Kota, I want you to meet Claudia. Claudia is starting work today. Could you show her around and explain some of our processes?\nM-Au: Of course, Ms. Park. Welcome to the team, Claudia!\nW-Br: Thank you. I'm coming from the Silver Ridge Inn, where I also worked at the front desk.\nM-Au: So you already have experience with taking reservations and checking in guests?\nW-Br: Yes, but we used a different software system than the one I see you have here.\nM-Au: It's easy to use. Let me show you how.",
+      "questions": [
+        {
+          "text": "What does Ms. Park ask the man to do?",
+          "options": [
+            { "text": "Assist a new employee" },
+            { "text": "Book an event" },
+            { "text": "Meet with a vendor" },
+            { "text": "Prepare a presentation" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "Where does the conversation most likely take place?",
+          "options": [
+            { "text": "At a museum" },
+            { "text": "At a technology firm" },
+            { "text": "At an airport" },
+            { "text": "At a hotel" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "What will the man do next?",
+          "options": [
+            { "text": "Provide some feedback" },
+            { "text": "Check a calendar" },
+            { "text": "Demonstrate a computer program" },
+            { "text": "Help a coworker find some supplies" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "53-55",
+      "audio": "audio/Test_07-53-55.mp3",
+      "transcript": "W-Br: Wow. I didn't expect this restaurant to be so popular—look at all the people waiting to be seated.\nW-Am: I know. It's brand-new—I didn't think anyone knew about it yet. Looks like we won't be able to get a table for a while.\nW-Br: Well, we don't have much time. We need to drive back to the office to train our interns at one o'clock. Should we go somewhere else?\nW-Am: Let's see if they offer takeout we can just order something to go.\nW-Br: Good idea. I'm looking forward to trying the spicy noodles.",
+      "questions": [
+        {
+          "text": "What do the speakers find surprising about a restaurant?",
+          "options": [
+            { "text": "Its prices" },
+            { "text": "Its popularity" },
+            { "text": "Its menu options" },
+            { "text": "Its decor" }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "Why are the speakers in a hurry?",
+          "options": [
+            { "text": "They need to catch a train." },
+            { "text": "They will be conducting an interview." },
+            { "text": "They will be leading a training session." },
+            { "text": "A business is about to close." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What will the speakers most likely do next?",
+          "options": [
+            { "text": "Go to another restaurant" },
+            { "text": "Try a free sample" },
+            { "text": "Order food to go" },
+            { "text": "Pay a bill" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "56-58",
+      "audio": "audio/Test_07-56-58.mp3",
+      "transcript": "W-Am: Hi, Ahmed. Did you see the e-mail from management?\nM-Au: I just got here to teach my aerobics class.\nW-Am: It looks like the gym is opening another facility just a few miles from here. I'm surprised they want to open another location so close by.\nM-Au: Well, this is a densely populated area.\nW-Am: True. I guess they'll have to hire more employees. There's just not enough of us to staff both locations.",
+      "questions": [
+        {
+          "text": "Where do the speakers most likely work?",
+          "options": [
+            { "text": "At a sporting goods store" },
+            { "text": "At a campground" },
+            { "text": "At a footwear factory" },
+            { "text": "At a fitness center" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Why does the man say, “this is a densely populated area”?",
+          "options": [
+            { "text": "To complain that traffic is heavy" },
+            { "text": "To suggest changes in regulations" },
+            { "text": "To explain a decision" },
+            { "text": "To request a review of property values" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman think a business should do?",
+          "options": [
+            { "text": "Hire more employees" },
+            { "text": "Place a large order" },
+            { "text": "Revise an employee handbook" },
+            { "text": "Advertise on social media" }
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "range": "59-61",
+      "audio": "audio/Test_07-59-61.mp3",
+      "transcript": "W-Br: Marcel, I'd like to plan a team-building event with our graphic design group.\nM-Au: Sure. We could reserve the conference room upstairs.\nW-Br: But the event wouldn't be just for on-site graphic designers. Nearly a third of our staff will be participating remotely.\nM-Au: Oh, you're right. Everyone needs to feel equally included. Let's have our on-site staff join the event from their desks.\nW-Br: OK. I'll do a search for effective team-building activities that we can do online.",
+      "questions": [
+        {
+          "text": "What is the conversation about?",
+          "options": [
+            { "text": "Organizing an event" },
+            { "text": "Preparing for a renovation" },
+            { "text": "Updating some software" },
+            { "text": "Selecting a caterer" }
+          ],
+          "correct": "A"
+        },
+        {
+          "text": "What does the woman imply when she says, 'Nearly a third of our staff will be participating remotely'?",
+          "options": [
+            { "text": "Travel expenses should be refunded." },
+            { "text": "Some workers may feel excluded." },
+            { "text": "A venue is not the correct size." },
+            { "text": "A workshop should be postponed." }
+          ],
+          "correct": "B"
+        },
+        {
+          "text": "What will the woman do next?",
+          "options": [
+            { "text": "Review an agenda" },
+            { "text": "Reserve an event space" },
+            { "text": "Research some online activities" },
+            { "text": "Check a budget" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "62-64",
+      "audio": "audio/Test_07-62-64.mp3",
+      "image": "images/T7_6264.png",
+      "transcript": "M-Au: Hi. I'm calling because I saw some coffee tables on your department store's Web site. I'd like to see them in person. Can you tell me if you have the same furniture selection in your store?\nW-Br: Yes, we do. We're fully stocked at the moment, so you'll be able to see everything that's on our online catalog.\nM-Au: OK. One more thing. I use a wheelchair, and I'm concerned about navigating your store.\nW-Br: Oh, that's not a problem. We have large elevators that can easily accommodate a wheelchair.\nM-Au: Great. Thanks for the information. I'll stop by later this afternoon.",
+      "questions": [
+        {
+          "text": "Look at the graphic. Which floor will the man visit?",
+          "options": [
+            { "text": "Floor 1" },
+            { "text": "Floor 2" },
+            { "text": "Floor 3" },
+            { "text": "Floor 4" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "Why is the man calling the store?",
+          "options": [
+            { "text": "To complain about receiving a faulty product" },
+            { "text": "To point out an error in an invoice" },
+            { "text": "To ask about seeing some merchandise" },
+            { "text": "To request delivery of a catalog" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman assure the man about?",
+          "options": [
+            { "text": "An online payment system is secure." },
+            { "text": "A building is wheelchair accessible." },
+            { "text": "A product is eligible for a refund." },
+            { "text": "A food court is open daily." }
+          ],
+          "correct": "B"
+        }
+      ]
+    },
+    {
+      "range": "65-67",
+      "audio": "audio/Test_07-65-67.mp3",
+      "image": "images/T7_6567.png",
+      "transcript": "W-Br: Adam, our Kyoto office just called. Our investors want me to present a project update there as soon as possible. Can you get me on the first flight to Kyoto tomorrow morning?\nM-Cn: Let me check. Per company policy, we can only use Blue Jet airlines for international travel-and unfortunately, that flight's not the first one out tomorrow.\nW-Br: That will have to do, thanks. And I'll need a ride to the airport too. Can you arrange that?\nM-Cn: Sure thing. I'll finalize the reservations and e-mail you the details.",
+      "questions": [
+        {
+          "text": "Why does the woman need to go to Kyoto?",
+          "options": [
+            { "text": "To attend a conference" },
+            { "text": "To sign a contract" },
+            { "text": "To find investors" },
+            { "text": "To report on a project" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. What time will the woman depart for Kyoto?",
+          "options": [
+            { "text": "At 6:02 A.M." },
+            { "text": "At 8:15 A.M." },
+            { "text": "At 9:07 A.M." },
+            { "text": "At 10:20 A.M." }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the man say he will do?",
+          "options": [
+            { "text": "Drive the woman to the airport" },
+            { "text": "Reserve a hotel" },
+            { "text": "E-mail some information" },
+            { "text": "Print out a boarding pass" }
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "range": "68-70",
+      "audio": "audio/Test_07-68-70.mp3",
+      "image": "images/T7_6870.png",
+      "transcript": "M-Au: Hi, Astrid. For tonight's six o'clock news broadcast, the lead story is going to be on the rumor that the Beavers' football team is going to build a stadium. Have you heard about the project?\nW-Br: My sources have confirmed the story, actually. I've just gained exclusive access to some bidding proposals. Four cities are competing for the project.\nM-Au: It's great you were able to confirm this before we went on the air. Do you know where the new stadium might be built?\nW-Br: Well, one document suggests that Columbia City's proposal is the favorite. However, the team does have three other bids to consider.",
+      "questions": [
+        {
+          "text": "Who most likely are the speakers?",
+          "options": [
+            { "text": "Architects" },
+            { "text": "Government officials" },
+            { "text": "News reporters" },
+            { "text": "Contractors" }
+          ],
+          "correct": "C"
+        },
+        {
+          "text": "What does the woman say she had access to?",
+          "options": [
+            { "text": "Uniform designs" },
+            { "text": "Sporting event tickets" },
+            { "text": "A company vehicle" },
+            { "text": "Bid proposals" }
+          ],
+          "correct": "D"
+        },
+        {
+          "text": "Look at the graphic. According to the woman, where will a stadium most likely be located?",
+          "options": [
+            { "text": "At site A" },
+            { "text": "At site B" },
+            { "text": "At site C" },
+            { "text": "At site D" }
+          ],
+          "correct": "C"
+        }
+      ]
+    }
+  ]
+}
