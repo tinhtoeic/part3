@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lịch sử làm bài - Diệu Thanh English</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Diệu Thanh English</h1>
+        <p class="subtitle">Lịch sử làm bài</p>
+        <div id="user-profile" class="user-profile">
+          <!-- User profile will be populated by JavaScript -->
+        </div>
+      </header>
+
+      <div class="history-screen">
+        <button id="back-to-home" class="back-button">
+          ← Quay lại trang chủ
+        </button>
+        <h2>Lịch sử làm bài của bạn</h2>
+        <div id="history-list" class="history-list">
+          <!-- History items will be populated by JavaScript -->
+        </div>
+      </div>
+
+      <footer>
+        <p class="made-by">Made by Nguyễn Tình</p>
+      </footer>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="history.js"></script>
+  </body>
+</html>

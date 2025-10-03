@@ -5,26 +5,116 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Diệu Thanh English</title>
     <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
   </head>
   <body>
     <div class="container">
+      <!-- Header -->
       <header>
         <h1>Diệu Thanh English</h1>
-        <p class="subtitle">Luyện Nghe TOEIC Part 3</p>
+        <p class="subtitle">
+          Luyện Nghe TOEIC Part 3 - Nâng tầm kỹ năng nghe hiểu
+        </p>
+
+        <!-- Enhanced User Profile -->
+        <div id="user-profile" class="enhanced-user-profile hidden">
+          <div class="user-info">
+            <img
+              id="user-avatar"
+              src=""
+              alt="Avatar"
+              class="enhanced-user-avatar"
+            />
+            <div class="user-details">
+              <div class="user-name" id="user-name-display"></div>
+              <div class="user-email" id="user-email-display"></div>
+            </div>
+          </div>
+          <div class="profile-actions">
+            <button id="history-btn" class="control-button">
+              📊 Lịch sử làm bài
+            </button>
+            <button id="admin-btn" class="admin-button hidden">
+              ⚙️ Admin Dashboard
+            </button>
+            <button id="logout-btn" class="logout-button">🚪 Đăng xuất</button>
+          </div>
+        </div>
+
+        <!-- Enhanced Login Container -->
+        <div id="login-container" class="enhanced-login-container">
+          <div class="login-header">
+            <h3>Chào mừng đến với Diệu Thanh English</h3>
+            <p>Đăng nhập để bắt đầu hành trình chinh phục TOEIC</p>
+          </div>
+          <button id="google-login-btn" class="enhanced-google-login-button">
+            <img
+              src="https://developers.google.com/identity/images/g-logo.png"
+              alt="Google"
+              class="enhanced-google-logo"
+            />
+            Đăng nhập với Google
+          </button>
+          <div class="achievement-badges">
+            <div class="badge">
+              <span class="badge-icon">🎯</span> Luyện tập thông minh
+            </div>
+            <div class="badge">
+              <span class="badge-icon">📈</span> Theo dõi tiến độ
+            </div>
+            <div class="badge">
+              <span class="badge-icon">🏆</span> Mục tiêu rõ ràng
+            </div>
+          </div>
+        </div>
       </header>
 
-      <div class="home-screen">
-        <div class="welcome-message">
-          <h2>Chào mừng đến với Luyện Nghe TOEIC</h2>
-          <p>Chọn một bài test bên dưới để bắt đầu luyện tập</p>
+      <!-- Welcome Section -->
+      <section class="welcome-section">
+        <h2>Chinh Phục TOEIC Part 3</h2>
+        <p class="subtitle">
+          Luyện nghe hiệu quả - Nắm vững kỹ năng - Đạt điểm cao
+        </p>
+
+        <div class="welcome-stats">
+          <div class="stat-item">
+            <span class="stat-number" id="total-tests-count">0</span>
+            <span class="stat-label">Bài Test</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="total-segments-count">0</span>
+            <span class="stat-label">Đoạn Hội Thoại</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="total-questions-count">0</span>
+            <span class="stat-label">Câu Hỏi</span>
+          </div>
         </div>
-        <div id="test-grid" class="test-grid"></div>
-      </div>
+      </section>
+
+      <!-- Test Grid Section -->
+      <section class="home-screen">
+        <div class="welcome-message">
+          <h2>Bắt Đầu Hành Trình Luyện Tập</h2>
+          <p>
+            Chọn bài test phù hợp và bắt đầu cải thiện kỹ năng nghe TOEIC ngay
+            hôm nay
+          </p>
+        </div>
+
+        <div id="test-grid" class="enhanced-test-grid">
+          <!-- Test cards will be populated by JavaScript -->
+        </div>
+      </section>
 
       <footer>
-        <p class="made-by">Made by Nguyễn Tình</p>
+        <p class="made-by">Made by Nguyễn Tình 💙</p>
       </footer>
     </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>

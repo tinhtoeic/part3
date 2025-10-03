@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - Diệu Thanh English</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Diệu Thanh English</h1>
+        <p class="subtitle">Admin Dashboard</p>
+        <div id="user-profile" class="user-profile">
+          <!-- User profile will be populated by JavaScript -->
+        </div>
+      </header>
+
+      <div class="admin-screen">
+        <button id="back-to-home" class="back-button">
+          ← Quay lại trang chủ
+        </button>
+        <h2>Quản lý kết quả người dùng</h2>
+
+        <div class="admin-controls">
+          <button id="refresh-data" class="control-button">
+            Làm mới dữ liệu
+          </button>
+          <button id="export-data" class="control-button">Xuất dữ liệu</button>
+        </div>
+
+        <div class="stats-overview">
+          <div class="stat-card">
+            <h3>Tổng số bài làm</h3>
+            <span id="total-tests" class="stat-number">0</span>
+          </div>
+          <div class="stat-card">
+            <h3>Số người dùng</h3>
+            <span id="total-users" class="stat-number">0</span>
+          </div>
+          <div class="stat-card">
+            <h3>Điểm trung bình</h3>
+            <span id="average-score" class="stat-number">0%</span>
+          </div>
+        </div>
+
+        <div id="results-table" class="results-table">
+          <!-- Results will be populated by JavaScript -->
+        </div>
+      </div>
+
+      <footer>
+        <p class="made-by">Made by Nguyễn Tình</p>
+      </footer>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
